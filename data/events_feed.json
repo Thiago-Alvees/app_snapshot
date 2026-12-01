@@ -1,7 +1,142 @@
 {
-  "generatedAt": "2026-11-28T03:09:58.780Z",
+  "generatedAt": "2026-12-01T09:57:12.264Z",
   "provider": "CVM IPE",
   "items": [
+    {
+      "id": "001023IPE261120260160793861-96:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Apresentações a analistas/agentes do mercado",
+      "subject": "Apresentação Institucional 3T26",
+      "referenceDate": "2026-11-26T00:00:00.000Z",
+      "deliveredAt": "2026-11-26T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594121&numSequencia=1118827&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE261120260160793861-96"
+    },
+    {
+      "id": "001023IPE261120260188307462-60:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Esclarecimentos sobre questionamentos da CVM/B3",
+      "subject": "Notícia divulgada na Mídia - Ofício 328/2026",
+      "referenceDate": "2026-11-26T00:00:00.000Z",
+      "deliveredAt": "2026-11-26T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594275&numSequencia=1118981&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE261120260188307462-60"
+    },
+    {
+      "id": "001023IPE241120260175028933-92:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Esclarecimentos sobre questionamentos da CVM/B3",
+      "subject": "Notícia divulgada na Mídia - Ofício 309/2026",
+      "referenceDate": "2026-11-24T00:00:00.000Z",
+      "deliveredAt": "2026-11-24T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593223&numSequencia=1117929&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE241120260175028933-92"
+    },
+    {
+      "id": "001023IPE241120260195920286-17:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Esclarecimentos sobre questionamentos da CVM/B3",
+      "subject": "Notícia divulgada na Mídia - Ofício 319/2026",
+      "referenceDate": "2026-11-24T00:00:00.000Z",
+      "deliveredAt": "2026-11-24T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593225&numSequencia=1117931&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE241120260195920286-17"
+    },
+    {
+      "id": "001023IPE241120260167075296-20:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Esclarecimentos sobre questionamentos da CVM/B3",
+      "subject": "Notícia divulgada na Mídia - Ofício 311/2026",
+      "referenceDate": "2026-11-24T00:00:00.000Z",
+      "deliveredAt": "2026-11-24T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593229&numSequencia=1117935&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE241120260167075296-20"
+    },
+    {
+      "id": "009512IPE241120260180608198-09:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Apresentações a analistas/agentes do mercado",
+      "subject": "Plano de Negócios Petrobras 2027- 2031",
+      "referenceDate": "2026-11-24T00:00:00.000Z",
+      "deliveredAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592801&numSequencia=1117507&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE241120260180608198-09"
+    },
+    {
+      "id": "009512IPE231120260140470306-42:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Fato Relevante",
+      "type": "",
+      "subject": "Petrobras informa sobre remuneração extraordinária aos acionistas",
+      "referenceDate": "2026-11-23T00:00:00.000Z",
+      "deliveredAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592677&numSequencia=1117383&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE231120260140470306-42"
+    },
+    {
+      "id": "009512IPE231120260100075645-23:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Fato Relevante",
+      "type": "",
+      "subject": "Petrobras retorna ao setor de etanol com aquisição de participação em produtora no Centro-Oeste",
+      "referenceDate": "2026-11-23T00:00:00.000Z",
+      "deliveredAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592757&numSequencia=1117463&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE231120260100075645-23"
+    },
+    {
+      "id": "009512IPE231120260295479886-51:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Fato Relevante",
+      "type": "",
+      "subject": "Petrobras aprova Plano de Negócios 2027-2031",
+      "referenceDate": "2026-11-23T00:00:00.000Z",
+      "deliveredAt": "2026-11-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592762&numSequencia=1117468&numVersao=2",
+      "version": "2",
+      "protocol": "009512IPE231120260295479886-51"
+    },
     {
       "id": "009512IPE171120260193110696-81:PETR4",
       "ticker": "PETR4",
@@ -1366,21 +1501,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552012&numSequencia=1076718&numVersao=1",
       "version": "1",
       "protocol": "019348IPE040820260121259872-75"
-    },
-    {
-      "id": "009512IPE030820260123647958-12:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Petrobras confirma Nova Descoberta de gás na Colômbia",
-      "referenceDate": "2026-08-03T00:00:00.000Z",
-      "deliveredAt": "2026-08-03T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1550828&numSequencia=1075534&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE030820260123647958-12"
     }
   ],
   "audit": {
@@ -1394,6 +1514,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 92
+    "itemsGenerated": 100
   }
 }
