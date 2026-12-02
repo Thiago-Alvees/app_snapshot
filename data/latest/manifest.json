@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "runDate": "2026-12-01",
+  "runDate": "2026-12-02",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-01T09:46:04.786Z",
-  "finishedAt": "2026-12-01T09:57:11.202Z",
-  "durationMs": 666416,
+  "startedAt": "2026-12-02T16:37:27.732Z",
+  "finishedAt": "2026-12-02T16:48:42.747Z",
+  "durationMs": 675015,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
@@ -24,7 +24,7 @@
     "marketSnapshotPath": "data/latest/market-snapshot.json",
     "benchmarksPath": "data/latest/benchmarks.json",
     "manifestPath": "data/latest/manifest.json",
-    "logsPath": "data/logs/2026-12-01/update-market-snapshot.log.jsonl"
+    "logsPath": "data/logs/2026-12-02/update-market-snapshot.log.jsonl"
   },
   "errors": [
     {
@@ -52,25 +52,25 @@
       "status": 429
     },
     {
-      "symbol": "BTHF11",
-      "category": "fii",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
-      "status": 429
-    },
-    {
       "symbol": "BRCR11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "CPTS11",
+      "symbol": "BTHF11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
       "symbol": "BTLG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
+      "status": 429
+    },
+    {
+      "symbol": "CPTS11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
