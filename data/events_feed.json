@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:48:43.649Z",
+  "generatedAt": "2026-12-03T21:06:54.979Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1411,21 +1411,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553780&numSequencia=1078486&numVersao=1",
       "version": "1",
       "protocol": "009512IPE060820260146941010-63"
-    },
-    {
-      "id": "019348IPE040820260290703299-31:ITUB4",
-      "ticker": "ITUB4",
-      "assetClass": "STOCK",
-      "cvmCode": 19348,
-      "companyName": "ITAÚ UNIBANCO HOLDING S.A.",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Informações sobre o Resultado do 2º Trimestre de 2026.",
-      "referenceDate": "2026-08-04T00:00:00.000Z",
-      "deliveredAt": "2026-08-05T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552244&numSequencia=1076950&numVersao=2",
-      "version": "2",
-      "protocol": "019348IPE040820260290703299-31"
     }
   ],
   "audit": {
@@ -1439,6 +1424,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 95
+    "itemsGenerated": 94
   }
 }

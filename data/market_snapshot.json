@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-02T16:37:27.733Z",
+  "generatedAt": "2026-12-03T20:55:35.677Z",
   "provider": "brapi",
   "items": [
     {
       "ticker": "ITUB4",
       "assetClass": "STOCK",
-      "price": 41.7,
-      "priceUpdatedAt": "2026-12-02T16:40:50.378Z"
+      "price": 40.48,
+      "priceUpdatedAt": "2026-12-03T20:59:05.101Z"
     },
     {
       "ticker": "MGLU3",
       "assetClass": "STOCK",
-      "price": 11.44,
-      "priceUpdatedAt": "2026-12-02T16:40:54.434Z"
+      "price": 9.99,
+      "priceUpdatedAt": "2026-12-03T20:59:06.713Z"
     },
     {
       "ticker": "PETR4",
       "assetClass": "STOCK",
-      "price": 41.98,
-      "priceUpdatedAt": "2026-12-02T16:40:25.979Z"
+      "price": 41.23,
+      "priceUpdatedAt": "2026-12-03T20:58:39.815Z"
     },
     {
       "ticker": "VALE3",
       "assetClass": "STOCK",
-      "price": 57.17,
-      "priceUpdatedAt": "2026-12-02T16:40:50.692Z"
+      "price": 57.65,
+      "priceUpdatedAt": "2026-12-03T20:59:05.446Z"
     }
   ]
 }
