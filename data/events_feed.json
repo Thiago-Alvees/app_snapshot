@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:06:54.979Z",
+  "generatedAt": "2026-12-04T10:44:56.926Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1381,36 +1381,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556004&numSequencia=1080710&numVersao=1",
       "version": "1",
       "protocol": "021610IPE110820260112757850-04"
-    },
-    {
-      "id": "009512IPE070820260164573017-72:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Desempenho 2T26",
-      "referenceDate": "2026-08-07T00:00:00.000Z",
-      "deliveredAt": "2026-08-06T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553805&numSequencia=1078511&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE070820260164573017-72"
-    },
-    {
-      "id": "009512IPE060820260146941010-63:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Fato Relevante",
-      "type": "",
-      "subject": "Petrobras informa sobre remuneração aos acionistas",
-      "referenceDate": "2026-08-06T00:00:00.000Z",
-      "deliveredAt": "2026-08-06T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553780&numSequencia=1078486&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE060820260146941010-63"
     }
   ],
   "audit": {
@@ -1424,6 +1394,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 94
+    "itemsGenerated": 92
   }
 }
