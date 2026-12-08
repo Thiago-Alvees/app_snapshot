@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-05T02:59:42.750Z",
+  "generatedAt": "2026-12-08T07:12:05.036Z",
   "provider": "CVM IPE",
   "items": [
+    {
+      "id": "001023IPE041220260119006009-10:BBAS3",
+      "ticker": "BBAS3",
+      "assetClass": "STOCK",
+      "cvmCode": 1023,
+      "companyName": "BANCO DO BRASIL S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Investor Day 2026",
+      "referenceDate": "2026-12-04T00:00:00.000Z",
+      "deliveredAt": "2026-12-04T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596905&numSequencia=1121611&numVersao=1",
+      "version": "1",
+      "protocol": "001023IPE041220260119006009-10"
+    },
+    {
+      "id": "019348IPE031220260149527846-79:ITUB4",
+      "ticker": "ITUB4",
+      "assetClass": "STOCK",
+      "cvmCode": 19348,
+      "companyName": "ITAÚ UNIBANCO HOLDING S.A.",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Letras Financeiras Subordinadas Perpétuas",
+      "referenceDate": "2026-12-03T00:00:00.000Z",
+      "deliveredAt": "2026-12-03T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596674&numSequencia=1121380&numVersao=1",
+      "version": "1",
+      "protocol": "019348IPE031220260149527846-79"
+    },
+    {
+      "id": "019348IPE301120260108111691-75:ITUB4",
+      "ticker": "ITUB4",
+      "assetClass": "STOCK",
+      "cvmCode": 19348,
+      "companyName": "ITAÚ UNIBANCO HOLDING S.A.",
+      "category": "Aviso aos Acionistas",
+      "type": "Outros avisos",
+      "subject": "Pagamento de Juros sobre Capital Próprio (JCP) - Ano 2027",
+      "referenceDate": "2026-11-30T00:00:00.000Z",
+      "deliveredAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594666&numSequencia=1119372&numVersao=1",
+      "version": "1",
+      "protocol": "019348IPE301120260108111691-75"
+    },
     {
       "id": "001023IPE261120260160793861-96:BBAS3",
       "ticker": "BBAS3",
@@ -1394,6 +1439,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 92
+    "itemsGenerated": 95
   }
 }
