@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:12:05.036Z",
+  "generatedAt": "2026-12-09T05:34:13.874Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1411,21 +1411,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556522&numSequencia=1081228&numVersao=1",
       "version": "1",
       "protocol": "001023IPE120820260139989202-58"
-    },
-    {
-      "id": "021610IPE110820260112757850-04:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Apresentação de Resultados do 2T26",
-      "referenceDate": "2026-08-11T00:00:00.000Z",
-      "deliveredAt": "2026-08-11T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556004&numSequencia=1080710&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE110820260112757850-04"
     }
   ],
   "audit": {
@@ -1439,6 +1424,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 95
+    "itemsGenerated": 94
   }
 }
