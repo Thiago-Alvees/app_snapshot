@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:34:13.874Z",
+  "generatedAt": "2026-12-10T09:27:14.833Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1381,36 +1381,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557293&numSequencia=1081999&numVersao=1",
       "version": "1",
       "protocol": "009512IPE130820260118130700-66"
-    },
-    {
-      "id": "001023IPE130820260190269817-10:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Apresentação do Resultado 2T26",
-      "referenceDate": "2026-08-13T00:00:00.000Z",
-      "deliveredAt": "2026-08-12T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556528&numSequencia=1081234&numVersao=1",
-      "version": "1",
-      "protocol": "001023IPE130820260190269817-10"
-    },
-    {
-      "id": "001023IPE120820260139989202-58:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Fato Relevante",
-      "type": "",
-      "subject": "Remuneração Complementar aos Acionistas 2T26",
-      "referenceDate": "2026-08-12T00:00:00.000Z",
-      "deliveredAt": "2026-08-12T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556522&numSequencia=1081228&numVersao=1",
-      "version": "1",
-      "protocol": "001023IPE120820260139989202-58"
     }
   ],
   "audit": {
@@ -1424,6 +1394,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 94
+    "itemsGenerated": 92
   }
 }
