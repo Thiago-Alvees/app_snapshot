@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:27:14.833Z",
+  "generatedAt": "2026-12-11T10:59:42.235Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1321,66 +1321,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558159&numSequencia=1082865&numVersao=1",
       "version": "1",
       "protocol": "009512IPE140820260152101859-88"
-    },
-    {
-      "id": "001023IPE130820260213481307-38:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Apresentação do Resultado 2T26",
-      "referenceDate": "2026-08-13T00:00:00.000Z",
-      "deliveredAt": "2026-08-13T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556817&numSequencia=1081523&numVersao=2",
-      "version": "2",
-      "protocol": "001023IPE130820260213481307-38"
-    },
-    {
-      "id": "021610IPE130820260178396475-88:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Dados Operacionais - julho 2026",
-      "referenceDate": "2026-08-13T00:00:00.000Z",
-      "deliveredAt": "2026-08-13T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557224&numSequencia=1081930&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE130820260178396475-88"
-    },
-    {
-      "id": "021610IPE130820260113796326-80:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Alteração na Diretoria Executiva",
-      "referenceDate": "2026-08-13T00:00:00.000Z",
-      "deliveredAt": "2026-08-13T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557442&numSequencia=1082148&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE130820260113796326-80"
-    },
-    {
-      "id": "009512IPE130820260118130700-66:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Relatório Fiscal 2T26",
-      "referenceDate": "2026-08-13T00:00:00.000Z",
-      "deliveredAt": "2026-08-13T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557293&numSequencia=1081999&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE130820260118130700-66"
     }
   ],
   "audit": {
@@ -1394,6 +1334,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 92
+    "itemsGenerated": 88
   }
 }
