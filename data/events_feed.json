@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:59:42.235Z",
+  "generatedAt": "2026-12-12T11:05:42.093Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1291,36 +1291,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558760&numSequencia=1083466&numVersao=1",
       "version": "1",
       "protocol": "019348IPE170820260125975715-51"
-    },
-    {
-      "id": "009512IPE140820260111860863-52:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Petrobras recebe pagamento de novas parcelas do Programa de Subvenção Econômica da gasolina e do GLP",
-      "referenceDate": "2026-08-14T00:00:00.000Z",
-      "deliveredAt": "2026-08-14T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558119&numSequencia=1082825&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE140820260111860863-52"
-    },
-    {
-      "id": "009512IPE140820260152101859-88:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Nova descoberta de hidrocarbonetos em águas ultra profundas na costa do Amapá",
-      "referenceDate": "2026-08-14T00:00:00.000Z",
-      "deliveredAt": "2026-08-14T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558159&numSequencia=1082865&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE140820260152101859-88"
     }
   ],
   "audit": {
@@ -1334,6 +1304,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 88
+    "itemsGenerated": 86
   }
 }
