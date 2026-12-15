@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "runDate": "2026-12-12",
+  "runDate": "2026-12-15",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-12T10:54:21.138Z",
-  "finishedAt": "2026-12-12T11:05:40.075Z",
-  "durationMs": 678937,
+  "startedAt": "2026-12-15T15:18:34.220Z",
+  "finishedAt": "2026-12-15T15:29:47.568Z",
+  "durationMs": 673348,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
@@ -24,15 +24,9 @@
     "marketSnapshotPath": "data/latest/market-snapshot.json",
     "benchmarksPath": "data/latest/benchmarks.json",
     "manifestPath": "data/latest/manifest.json",
-    "logsPath": "data/logs/2026-12-12/update-market-snapshot.log.jsonl"
+    "logsPath": "data/logs/2026-12-15/update-market-snapshot.log.jsonl"
   },
   "errors": [
-    {
-      "symbol": "ABCP11",
-      "category": "fii",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
-      "status": 429
-    },
     {
       "symbol": "AIEC11",
       "category": "fii",
@@ -40,13 +34,19 @@
       "status": 429
     },
     {
-      "symbol": "ALZR11",
+      "symbol": "ABCP11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
       "symbol": "BRCO11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
+      "status": 429
+    },
+    {
+      "symbol": "ALZR11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -100,13 +100,13 @@
       "status": 429
     },
     {
-      "symbol": "GGRC11",
+      "symbol": "HCTR11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "HCTR11",
+      "symbol": "GGRC11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -160,13 +160,13 @@
       "status": 429
     },
     {
-      "symbol": "KNRI11",
+      "symbol": "KNSC11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "KNSC11",
+      "symbol": "KNRI11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -256,13 +256,13 @@
       "status": 429
     },
     {
-      "symbol": "VGIR11",
+      "symbol": "VILG11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "VILG11",
+      "symbol": "VGIR11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -412,13 +412,13 @@
       "status": null
     },
     {
-      "symbol": "MRFG3",
+      "symbol": "ALOS3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "ALOS3",
+      "symbol": "MRFG3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -712,13 +712,13 @@
       "status": null
     },
     {
-      "symbol": "PACB11",
+      "symbol": "GOLD11T",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "GOLD11T",
+      "symbol": "PACB11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -820,25 +820,25 @@
       "status": null
     },
     {
-      "symbol": "QQQI11",
-      "category": "etf",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "USTK11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "IBOB11",
+      "symbol": "QQQI11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "HTEK11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IBOB11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -880,13 +880,13 @@
       "status": null
     },
     {
-      "symbol": "GOGL34",
+      "symbol": "AMZO34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "AMZO34",
+      "symbol": "GOGL34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -904,25 +904,25 @@
       "status": null
     },
     {
-      "symbol": "NFLX34",
-      "category": "bdr",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "META34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "INTC34",
+      "symbol": "NFLX34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "DISB34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "INTC34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
