@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:38:49.299Z",
+  "generatedAt": "2026-12-17T01:54:57.423Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1441,36 +1441,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559993&numSequencia=1084699&numVersao=1",
       "version": "1",
       "protocol": "021610IPE200820260145288250-33"
-    },
-    {
-      "id": "001023IPE190820260184500254-29:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Fato Relevante",
-      "type": "",
-      "subject": "JCP antecipação 3T26",
-      "referenceDate": "2026-08-19T00:00:00.000Z",
-      "deliveredAt": "2026-08-19T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559643&numSequencia=1084349&numVersao=1",
-      "version": "1",
-      "protocol": "001023IPE190820260184500254-29"
-    },
-    {
-      "id": "021610IPE190820260186269898-74:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Aquisição/Alienação de Participação Acionária (art. 12 da Instr. CVM nº 358)",
-      "subject": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-      "referenceDate": "2026-08-19T00:00:00.000Z",
-      "deliveredAt": "2026-08-19T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559278&numSequencia=1083984&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE190820260186269898-74"
     }
   ],
   "audit": {
@@ -1484,6 +1454,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 98
+    "itemsGenerated": 96
   }
 }
