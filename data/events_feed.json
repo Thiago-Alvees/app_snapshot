@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:54:57.423Z",
+  "generatedAt": "2026-12-18T00:29:12.171Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1426,21 +1426,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560073&numSequencia=1084779&numVersao=1",
       "version": "1",
       "protocol": "009512IPE210820260148439688-75"
-    },
-    {
-      "id": "021610IPE200820260145288250-33:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Relatório de Informações Financeiras Relacionadas à Sustentabilidade",
-      "referenceDate": "2026-08-20T00:00:00.000Z",
-      "deliveredAt": "2026-08-20T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559993&numSequencia=1084699&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE200820260145288250-33"
     }
   ],
   "audit": {
@@ -1454,6 +1439,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 96
+    "itemsGenerated": 95
   }
 }

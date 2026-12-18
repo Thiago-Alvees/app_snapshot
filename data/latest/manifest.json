@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "runDate": "2026-12-16",
+  "runDate": "2026-12-17",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-17T01:43:45.062Z",
-  "finishedAt": "2026-12-17T01:54:56.134Z",
-  "durationMs": 671072,
+  "startedAt": "2026-12-18T00:17:48.119Z",
+  "finishedAt": "2026-12-18T00:29:10.790Z",
+  "durationMs": 682671,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
@@ -24,7 +24,7 @@
     "marketSnapshotPath": "data/latest/market-snapshot.json",
     "benchmarksPath": "data/latest/benchmarks.json",
     "manifestPath": "data/latest/manifest.json",
-    "logsPath": "data/logs/2026-12-16/update-market-snapshot.log.jsonl"
+    "logsPath": "data/logs/2026-12-17/update-market-snapshot.log.jsonl"
   },
   "errors": [
     {
@@ -64,13 +64,13 @@
       "status": 429
     },
     {
-      "symbol": "CPTS11",
+      "symbol": "BTLG11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "BTLG11",
+      "symbol": "CPTS11",
       "category": "fii",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -304,13 +304,13 @@
       "status": 429
     },
     {
-      "symbol": "VAMO3",
+      "symbol": "ITSA4",
       "category": "acao",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
     },
     {
-      "symbol": "ITSA4",
+      "symbol": "VAMO3",
       "category": "acao",
       "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
       "status": 429
@@ -348,17 +348,17 @@
     {
       "symbol": "PRIO3",
       "category": "acao",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. 370 chamadas suas já foram recusadas neste ciclo. A cota volta em 18/12/2026; até lá sua aplicação para de receb",
+      "status": 429
     },
     {
-      "symbol": "AXIA3",
+      "symbol": "BRAV3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "BRAV3",
+      "symbol": "AXIA3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -376,13 +376,13 @@
       "status": null
     },
     {
-      "symbol": "RUMO3",
+      "symbol": "PETR3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "PETR3",
+      "symbol": "RUMO3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -412,13 +412,13 @@
       "status": null
     },
     {
-      "symbol": "ALOS3",
+      "symbol": "MRFG3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "MRFG3",
+      "symbol": "ALOS3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -508,13 +508,13 @@
       "status": null
     },
     {
-      "symbol": "VIVT3",
+      "symbol": "SAPR11",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "SAPR11",
+      "symbol": "VIVT3",
       "category": "acao",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -652,19 +652,13 @@
       "status": null
     },
     {
-      "symbol": "TECK11",
-      "category": "etf",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "QSOL11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "SPXR11",
+      "symbol": "TECK11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -676,13 +670,19 @@
       "status": null
     },
     {
-      "symbol": "IVVB11",
+      "symbol": "SPXR11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "SPXI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IVVB11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -700,13 +700,13 @@
       "status": null
     },
     {
-      "symbol": "DOLA11",
+      "symbol": "AUPO11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "AUPO11",
+      "symbol": "DOLA11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -724,25 +724,25 @@
       "status": null
     },
     {
-      "symbol": "QETH11",
-      "category": "etf",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "BITI11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "ACWI11",
+      "symbol": "QETH11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "SOLH11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ACWI11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -760,13 +760,13 @@
       "status": null
     },
     {
-      "symbol": "USAL11",
+      "symbol": "WRLD11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "WRLD11",
+      "symbol": "USAL11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -784,13 +784,13 @@
       "status": null
     },
     {
-      "symbol": "IMAB11",
+      "symbol": "NTNS11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "NTNS11",
+      "symbol": "IMAB11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -928,25 +928,25 @@
       "status": null
     },
     {
-      "symbol": "ORCL34",
-      "category": "bdr",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "PYPL34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "MCDC34",
+      "symbol": "ORCL34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "VISA34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "MCDC34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -976,26 +976,26 @@
       "status": null
     },
     {
-      "symbol": "N1KE34",
-      "category": "bdr",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "WALM34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "IFIX",
+      "symbol": "N1KE34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IBOV",
       "category": "benchmark",
       "kind": "index",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "IBOV",
+      "symbol": "IFIX",
       "category": "benchmark",
       "kind": "index",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
