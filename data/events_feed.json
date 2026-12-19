@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:29:12.171Z",
+  "generatedAt": "2026-12-19T00:10:47.699Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1411,21 +1411,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561840&numSequencia=1086546&numVersao=1",
       "version": "1",
       "protocol": "009512IPE270820260184420606-62"
-    },
-    {
-      "id": "009512IPE210820260148439688-75:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Petrobras inicia negociação para blocos exploratórios em Gana",
-      "referenceDate": "2026-08-21T00:00:00.000Z",
-      "deliveredAt": "2026-08-21T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560073&numSequencia=1084779&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE210820260148439688-75"
     }
   ],
   "audit": {
@@ -1439,6 +1424,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 95
+    "itemsGenerated": 94
   }
 }

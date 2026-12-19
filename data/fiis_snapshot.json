@@ -1,5 +1,178 @@
 {
-  "generatedAt": "2026-12-18T00:17:48.120Z",
+  "generatedAt": "2026-12-19T00:10:15.307Z",
   "provider": "brapi",
-  "items": []
+  "items": [
+    {
+      "ticker": "ABCP11",
+      "price": 69.2
+    },
+    {
+      "ticker": "AIEC11",
+      "price": 71.5
+    },
+    {
+      "ticker": "ALZR11",
+      "price": 9.41
+    },
+    {
+      "ticker": "BRCO11",
+      "price": 103.45
+    },
+    {
+      "ticker": "BRCR11",
+      "price": 39.27
+    },
+    {
+      "ticker": "BTHF11",
+      "price": 7.46
+    },
+    {
+      "ticker": "BTLG11",
+      "price": 94.5
+    },
+    {
+      "ticker": "CPTS11",
+      "price": 6.38
+    },
+    {
+      "ticker": "DEVA11",
+      "price": 12.99
+    },
+    {
+      "ticker": "FIIB11",
+      "price": 414.26
+    },
+    {
+      "ticker": "FLRP11",
+      "price": 19.98
+    },
+    {
+      "ticker": "GARE11",
+      "price": 7.83
+    },
+    {
+      "ticker": "GGRC11",
+      "price": 8.02
+    },
+    {
+      "ticker": "HCTR11",
+      "price": 9.18
+    },
+    {
+      "ticker": "HGBS11",
+      "price": 16.74
+    },
+    {
+      "ticker": "HGLG11",
+      "price": 143.75
+    },
+    {
+      "ticker": "HGRE11",
+      "price": 100.4
+    },
+    {
+      "ticker": "HGRU11",
+      "price": 111.08
+    },
+    {
+      "ticker": "HSLG11",
+      "price": 75.55
+    },
+    {
+      "ticker": "HSML11",
+      "price": 77.85
+    },
+    {
+      "ticker": "JSRE11",
+      "price": 56.68
+    },
+    {
+      "ticker": "KNCR11",
+      "price": 101.65
+    },
+    {
+      "ticker": "KNRI11",
+      "price": 146.1
+    },
+    {
+      "ticker": "KNSC11",
+      "price": 7.8
+    },
+    {
+      "ticker": "LVBI11",
+      "price": 102.5
+    },
+    {
+      "ticker": "MXRF11",
+      "price": 8.44
+    },
+    {
+      "ticker": "PMLL11",
+      "price": 95.16
+    },
+    {
+      "ticker": "PVBI11",
+      "price": 58.49
+    },
+    {
+      "ticker": "RBRL11",
+      "price": 65.6
+    },
+    {
+      "ticker": "RBVA11",
+      "price": 7.43
+    },
+    {
+      "ticker": "RCRB11",
+      "price": 129.38
+    },
+    {
+      "ticker": "RECR11",
+      "price": 50.42
+    },
+    {
+      "ticker": "RECT11",
+      "price": 30.49
+    },
+    {
+      "ticker": "RZTR11",
+      "price": 65
+    },
+    {
+      "ticker": "TORD11",
+      "price": 0.91
+    },
+    {
+      "ticker": "URPR11",
+      "price": 14
+    },
+    {
+      "ticker": "VGHF11",
+      "price": 3.7
+    },
+    {
+      "ticker": "VGIR11",
+      "price": 7.59
+    },
+    {
+      "ticker": "VILG11",
+      "price": 89.8
+    },
+    {
+      "ticker": "VINO11",
+      "price": 3.76
+    },
+    {
+      "ticker": "VISC11",
+      "price": 98.65
+    },
+    {
+      "ticker": "XPLG11",
+      "price": 81.34
+    },
+    {
+      "ticker": "XPML11",
+      "price": 84.9
+    }
+  ]
 }
