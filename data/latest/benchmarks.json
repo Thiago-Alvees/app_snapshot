@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:10:15.307Z",
+  "generatedAt": "2026-12-22T02:35:24.549Z",
   "timezone": "America/Fortaleza",
-  "runDate": "2026-12-18",
+  "runDate": "2026-12-21",
   "provider": "brapi",
   "items": [
     {
@@ -10,20 +10,20 @@
       "symbol": "USDBRL",
       "pair": "USD-BRL",
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:45.893Z",
-      "asOf": "2026-12-18T16:04:25.000Z",
-      "bid": 5.6801,
-      "ask": 5.6807,
-      "change": -0.0449,
+      "collectedAt": "2026-12-22T02:35:56.570Z",
+      "asOf": "2026-12-21T16:03:25.000Z",
+      "bid": 5.6753,
+      "ask": 5.6759,
+      "change": -0.0048,
       "changePercent": null,
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:45.944Z",
+        "requestedAt": "2026-12-22T02:35:56.605Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/USDBRL.currency.json"
+        "path": "data/raw/2026-12-21/benchmarks/USDBRL.currency.json"
       }
     },
     {
@@ -31,16 +31,16 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:44.434Z",
+      "collectedAt": "2026-12-22T02:35:55.126Z",
       "asOf": null,
       "quote": {
-        "price": 165061.4,
-        "change": 35.21,
-        "changePercent": 0.02,
-        "open": 165024.984375,
-        "previousClose": 165026.19,
-        "dayHigh": 165255.078125,
-        "dayLow": 163721.625,
+        "price": 167388.4,
+        "change": 2327,
+        "changePercent": 1.41,
+        "open": 167388.4,
+        "previousClose": 165061.4,
+        "dayHigh": 167388.4,
+        "dayLow": 167388.4,
         "volume": null,
         "marketCap": null,
         "currency": "BRL"
@@ -49,25 +49,9 @@
         "pe": null,
         "eps": 0,
         "week52High": 209714,
-        "week52Low": 157306
+        "week52Low": 167388.4
       },
       "history3m": [
-        {
-          "date": "2026-09-21",
-          "open": 185247,
-          "high": 187434,
-          "low": 185247,
-          "close": 186595.6,
-          "volume": 8663200
-        },
-        {
-          "date": "2026-09-22",
-          "open": 186578,
-          "high": 187672,
-          "low": 184977,
-          "close": 187422.92,
-          "volume": 9590000
-        },
         {
           "date": "2026-09-23",
           "open": 187420,
@@ -542,10 +526,18 @@
         },
         {
           "date": "2026-12-18",
-          "open": 165024.9844,
-          "high": 165255.0781,
-          "low": 163721.625,
-          "close": 165061.4063,
+          "open": 165025,
+          "high": 165255,
+          "low": 163722,
+          "close": 165061.41,
+          "volume": 12884300
+        },
+        {
+          "date": "2026-12-21",
+          "open": 0,
+          "high": 167388.4,
+          "low": 0,
+          "close": 167388.4,
           "volume": 0
         }
       ],
@@ -555,13 +547,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/^BVSP.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:44.477Z",
+        "requestedAt": "2026-12-22T02:35:55.157Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/IBOV.index.json"
+        "path": "data/raw/2026-12-21/benchmarks/IBOV.index.json"
       }
     },
     {
@@ -569,16 +561,16 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:44.764Z",
+      "collectedAt": "2026-12-22T02:35:55.442Z",
       "asOf": null,
       "quote": {
-        "price": 11646.23,
-        "change": 90.29,
-        "changePercent": 0.78,
-        "open": 11646.23,
-        "previousClose": 11555.94,
-        "dayHigh": 11646.23,
-        "dayLow": 11646.23,
+        "price": 11768.47,
+        "change": 161.51,
+        "changePercent": 1.39,
+        "open": 11768.47,
+        "previousClose": 11606.96,
+        "dayHigh": 11768.47,
+        "dayLow": 11768.47,
         "volume": null,
         "marketCap": null,
         "currency": "BRL"
@@ -590,22 +582,6 @@
         "week52Low": 11238.41
       },
       "history3m": [
-        {
-          "date": "2026-09-21",
-          "open": 0,
-          "high": 0,
-          "low": 0,
-          "close": 13018.05,
-          "volume": 0
-        },
-        {
-          "date": "2026-09-22",
-          "open": 0,
-          "high": 0,
-          "low": 0,
-          "close": 13058.32,
-          "volume": 0
-        },
         {
           "date": "2026-09-23",
           "open": 0,
@@ -1077,6 +1053,22 @@
           "low": 0,
           "close": 11646.23,
           "volume": 0
+        },
+        {
+          "date": "2026-12-18",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 11606.96,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-21",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 11768.47,
+          "volume": 0
         }
       ],
       "branding": {
@@ -1085,13 +1077,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IDIV.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:45.911Z",
+        "requestedAt": "2026-12-22T02:35:56.738Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/IDIV.index.json"
+        "path": "data/raw/2026-12-21/benchmarks/IDIV.index.json"
       }
     },
     {
@@ -1099,16 +1091,16 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:43.894Z",
+      "collectedAt": "2026-12-22T02:35:54.951Z",
       "asOf": null,
       "quote": {
-        "price": 3468.77,
-        "change": 43.35,
-        "changePercent": 1.27,
-        "open": 3426.1298828125,
-        "previousClose": 3425.42,
-        "dayHigh": 3489.590087890625,
-        "dayLow": 3419.889892578125,
+        "price": 3548.22,
+        "change": 79.45,
+        "changePercent": 2.29,
+        "open": 3548.22,
+        "previousClose": 3468.77,
+        "dayHigh": 3548.22,
+        "dayLow": 3548.22,
         "volume": null,
         "marketCap": null,
         "currency": "BRL"
@@ -1116,26 +1108,10 @@
       "stats": {
         "pe": null,
         "eps": 0,
-        "week52High": 3489.59,
-        "week52Low": 3419.89
+        "week52High": 3548.22,
+        "week52Low": 3548.22
       },
       "history3m": [
-        {
-          "date": "2026-09-21",
-          "open": 0,
-          "high": 0,
-          "low": 0,
-          "close": 3761.68,
-          "volume": 0
-        },
-        {
-          "date": "2026-09-22",
-          "open": 0,
-          "high": 0,
-          "low": 0,
-          "close": 3746.3,
-          "volume": 0
-        },
         {
           "date": "2026-09-23",
           "open": 0,
@@ -1607,6 +1583,22 @@
           "low": 0,
           "close": 3425.42,
           "volume": 0
+        },
+        {
+          "date": "2026-12-18",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 3468.77,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-21",
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "close": 3548.22,
+          "volume": 0
         }
       ],
       "branding": {
@@ -1615,13 +1607,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IFIX.SA.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:44.153Z",
+        "requestedAt": "2026-12-22T02:35:55.139Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/IFIX.index.json"
+        "path": "data/raw/2026-12-21/benchmarks/IFIX.index.json"
       }
     },
     {
@@ -1629,7 +1621,7 @@
       "symbol": "IPCA",
       "country": "brazil",
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:45.563Z",
+      "collectedAt": "2026-12-22T02:35:56.241Z",
       "lastValue": 4.82,
       "lastDate": "2026-11-01",
       "series": [
@@ -1679,13 +1671,13 @@
         }
       ],
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:45.599Z",
+        "requestedAt": "2026-12-22T02:35:56.285Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/IPCA.inflation.json"
+        "path": "data/raw/2026-12-21/benchmarks/IPCA.inflation.json"
       }
     },
     {
@@ -1693,22 +1685,10 @@
       "symbol": "CDI",
       "country": "brazil",
       "source": "brapi",
-      "collectedAt": "2026-12-19T00:10:45.226Z",
+      "collectedAt": "2026-12-22T02:35:55.905Z",
       "lastValue": 13.75,
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-21",
       "series": [
-        {
-          "date": "2025-12-19",
-          "value": 15
-        },
-        {
-          "date": "2025-12-20",
-          "value": 15
-        },
-        {
-          "date": "2025-12-21",
-          "value": 15
-        },
         {
           "date": "2025-12-22",
           "value": 15
@@ -3156,16 +3136,28 @@
         {
           "date": "2026-12-18",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-19",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-20",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-21",
+          "value": 13.75
         }
       ],
       "providerMeta": {
-        "requestedAt": "2026-12-19T00:10:45.267Z",
+        "requestedAt": "2026-12-22T02:35:55.949Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-18/benchmarks/CDI.primeRate.json"
+        "path": "data/raw/2026-12-21/benchmarks/CDI.primeRate.json"
       }
     }
   ]

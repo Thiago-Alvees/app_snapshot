@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-19T00:10:47.699Z",
+  "generatedAt": "2026-12-22T02:35:58.417Z",
   "provider": "CVM IPE",
   "items": [
+    {
+      "id": "009512IPE181220260141651090-05:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Petrobras informa sobre decisão favorável em arbitragem.",
+      "referenceDate": "2026-12-18T00:00:00.000Z",
+      "deliveredAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602617&numSequencia=1127323&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE181220260141651090-05"
+    },
+    {
+      "id": "021610IPE161220260101214444-82:B3SA3",
+      "ticker": "B3SA3",
+      "assetClass": "STOCK",
+      "cvmCode": 21610,
+      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Processo Administrativo do CADE - Termo de Compromisso de Cessação (TCC)",
+      "referenceDate": "2026-12-16T00:00:00.000Z",
+      "deliveredAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601384&numSequencia=1126090&numVersao=1",
+      "version": "1",
+      "protocol": "021610IPE161220260101214444-82"
+    },
+    {
+      "id": "005410IPE151220260133820008-41:WEGE3",
+      "ticker": "WEGE3",
+      "assetClass": "STOCK",
+      "cvmCode": 5410,
+      "companyName": "WEG SA",
+      "category": "Aviso aos Acionistas",
+      "type": "Outros avisos",
+      "subject": "Dividendos/Juros sobre Capital Próprio",
+      "referenceDate": "2026-12-15T00:00:00.000Z",
+      "deliveredAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601067&numSequencia=1125773&numVersao=1",
+      "version": "1",
+      "protocol": "005410IPE151220260133820008-41"
+    },
+    {
+      "id": "005410IPE151220260182894439-44:WEGE3",
+      "ticker": "WEGE3",
+      "assetClass": "STOCK",
+      "cvmCode": 5410,
+      "companyName": "WEG SA",
+      "category": "Fato Relevante",
+      "type": "",
+      "subject": "Redefinição do Grupo de Controle da WEG",
+      "referenceDate": "2026-12-15T00:00:00.000Z",
+      "deliveredAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601196&numSequencia=1125902&numVersao=1",
+      "version": "1",
+      "protocol": "005410IPE151220260182894439-44"
+    },
+    {
+      "id": "009512IPE141220260174730518-56:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Petrobras recebe pagamento de novas parcelas dos Programas de Subvenção Econômica do diesel e gasolina",
+      "referenceDate": "2026-12-14T00:00:00.000Z",
+      "deliveredAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600768&numSequencia=1125474&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE141220260174730518-56"
+    },
     {
       "id": "001023IPE111220260179872559-41:BBAS3",
       "ticker": "BBAS3",
@@ -1424,6 +1499,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 94
+    "itemsGenerated": 99
   }
 }
