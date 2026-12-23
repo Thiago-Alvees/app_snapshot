@@ -1,582 +1,582 @@
 {
-  "generatedAt": "2026-12-22T02:35:24.549Z",
+  "generatedAt": "2026-12-23T01:07:58.978Z",
   "provider": "brapi",
   "items": [
     {
       "ticker": "ABEV3",
       "assetClass": "STOCK",
-      "price": 15.04,
-      "priceUpdatedAt": "2026-12-22T02:35:34.747Z"
+      "price": 14.89,
+      "priceUpdatedAt": "2026-12-23T01:08:07.501Z"
     },
     {
       "ticker": "ALOS3",
       "assetClass": "STOCK",
-      "price": 27.21,
-      "priceUpdatedAt": "2026-12-22T02:35:37.829Z"
+      "price": 26.98,
+      "priceUpdatedAt": "2026-12-23T01:08:09.813Z"
     },
     {
       "ticker": "ASAI3",
       "assetClass": "STOCK",
-      "price": 10.36,
-      "priceUpdatedAt": "2026-12-22T02:35:35.080Z"
+      "price": 9.97,
+      "priceUpdatedAt": "2026-12-23T01:08:08.012Z"
     },
     {
       "ticker": "AXIA3",
       "assetClass": "STOCK",
-      "price": 49.97,
-      "priceUpdatedAt": "2026-12-22T02:35:35.698Z"
+      "price": 49.1,
+      "priceUpdatedAt": "2026-12-23T01:08:08.374Z"
     },
     {
       "ticker": "AXIA7",
       "assetClass": "STOCK",
-      "price": 50.76,
-      "priceUpdatedAt": "2026-12-22T02:35:37.255Z"
+      "price": 49.55,
+      "priceUpdatedAt": "2026-12-23T01:08:09.365Z"
     },
     {
       "ticker": "B3SA3",
       "assetClass": "STOCK",
-      "price": 15.4,
-      "priceUpdatedAt": "2026-12-22T02:35:33.388Z"
+      "price": 15.31,
+      "priceUpdatedAt": "2026-12-23T01:08:06.362Z"
     },
     {
       "ticker": "BBAS3",
       "assetClass": "STOCK",
-      "price": 14.93,
-      "priceUpdatedAt": "2026-12-22T02:35:35.066Z"
+      "price": 14.5,
+      "priceUpdatedAt": "2026-12-23T01:08:07.794Z"
     },
     {
       "ticker": "BBDC4",
       "assetClass": "STOCK",
-      "price": 14.2,
-      "priceUpdatedAt": "2026-12-22T02:35:34.061Z"
+      "price": 14.06,
+      "priceUpdatedAt": "2026-12-23T01:08:07.154Z"
     },
     {
       "ticker": "BBSE3",
       "assetClass": "STOCK",
-      "price": 36,
-      "priceUpdatedAt": "2026-12-22T02:35:40.287Z"
+      "price": 35.82,
+      "priceUpdatedAt": "2026-12-23T01:08:11.925Z"
     },
     {
       "ticker": "BPAC11",
       "assetClass": "STOCK",
-      "price": 55.2,
-      "priceUpdatedAt": "2026-12-22T02:35:39.433Z"
+      "price": 54.25,
+      "priceUpdatedAt": "2026-12-23T01:08:11.252Z"
     },
     {
       "ticker": "BRAV3",
       "assetClass": "STOCK",
-      "price": 10.98,
-      "priceUpdatedAt": "2026-12-22T02:35:35.409Z"
+      "price": 10.94,
+      "priceUpdatedAt": "2026-12-23T01:08:08.294Z"
     },
     {
       "ticker": "CMIG4",
       "assetClass": "STOCK",
-      "price": 11.32,
-      "priceUpdatedAt": "2026-12-22T02:35:36.039Z"
+      "price": 11.04,
+      "priceUpdatedAt": "2026-12-23T01:08:08.671Z"
     },
     {
       "ticker": "CPFE3",
       "assetClass": "STOCK",
-      "price": 42.33,
-      "priceUpdatedAt": "2026-12-22T02:35:41.208Z"
+      "price": 41.76,
+      "priceUpdatedAt": "2026-12-23T01:08:12.713Z"
     },
     {
       "ticker": "CPLE3",
       "assetClass": "STOCK",
-      "price": 15.19,
-      "priceUpdatedAt": "2026-12-22T02:35:33.407Z"
+      "price": 15.06,
+      "priceUpdatedAt": "2026-12-23T01:08:06.585Z"
     },
     {
       "ticker": "CSAN3",
       "assetClass": "STOCK",
-      "price": 3.29,
-      "priceUpdatedAt": "2026-12-22T02:35:34.053Z"
+      "price": 3.14,
+      "priceUpdatedAt": "2026-12-23T01:08:06.936Z"
     },
     {
       "ticker": "CSMG3",
       "assetClass": "STOCK",
-      "price": 60.86,
-      "priceUpdatedAt": "2026-12-22T02:35:40.108Z"
+      "price": 60.45,
+      "priceUpdatedAt": "2026-12-23T01:08:11.827Z"
     },
     {
       "ticker": "ELET3",
       "assetClass": "STOCK",
-      "price": 49.97,
-      "priceUpdatedAt": "2026-12-22T02:35:41.539Z"
+      "price": 49.1,
+      "priceUpdatedAt": "2026-12-23T01:08:13.000Z"
     },
     {
       "ticker": "ELET6",
       "assetClass": "STOCK",
-      "price": 49.97,
-      "priceUpdatedAt": "2026-12-22T02:35:41.600Z"
+      "price": 49.1,
+      "priceUpdatedAt": "2026-12-23T01:08:13.073Z"
     },
     {
       "ticker": "EMBR3",
       "assetClass": "STOCK",
       "price": 111.65,
-      "priceUpdatedAt": "2026-12-22T02:35:39.764Z"
+      "priceUpdatedAt": "2026-12-23T01:08:11.537Z"
     },
     {
       "ticker": "ENEV3",
       "assetClass": "STOCK",
-      "price": 27.44,
-      "priceUpdatedAt": "2026-12-22T02:35:37.610Z"
+      "price": 27.09,
+      "priceUpdatedAt": "2026-12-23T01:08:09.645Z"
     },
     {
       "ticker": "ENGI11",
       "assetClass": "STOCK",
-      "price": 50.63,
-      "priceUpdatedAt": "2026-12-22T02:35:40.948Z"
+      "price": 49.68,
+      "priceUpdatedAt": "2026-12-23T01:08:12.497Z"
     },
     {
       "ticker": "EQTL3",
       "assetClass": "STOCK",
-      "price": 35.57,
-      "priceUpdatedAt": "2026-12-22T02:35:38.147Z"
+      "price": 34.92,
+      "priceUpdatedAt": "2026-12-23T01:08:10.108Z"
     },
     {
       "ticker": "GGBR4",
       "assetClass": "STOCK",
-      "price": 24.49,
-      "priceUpdatedAt": "2026-12-22T02:35:37.516Z"
+      "price": 24.55,
+      "priceUpdatedAt": "2026-12-23T01:08:09.522Z"
     },
     {
       "ticker": "ITSA4",
       "assetClass": "STOCK",
-      "price": 12.89,
-      "priceUpdatedAt": "2026-12-22T02:35:33.715Z"
+      "price": 12.7,
+      "priceUpdatedAt": "2026-12-23T01:08:06.644Z"
     },
     {
       "ticker": "ITUB4",
       "assetClass": "STOCK",
-      "price": 39.17,
-      "priceUpdatedAt": "2026-12-22T02:35:34.419Z"
+      "price": 38.86,
+      "priceUpdatedAt": "2026-12-23T01:08:07.224Z"
     },
     {
       "ticker": "JBSS3",
       "assetClass": "STOCK",
-      "price": 74.9,
-      "priceUpdatedAt": "2026-12-22T02:35:41.933Z"
+      "price": 76.92,
+      "priceUpdatedAt": "2026-12-23T01:08:13.288Z"
     },
     {
       "ticker": "KLBN11",
       "assetClass": "STOCK",
-      "price": 13.81,
-      "priceUpdatedAt": "2026-12-22T02:35:42.260Z"
+      "price": 13.54,
+      "priceUpdatedAt": "2026-12-23T01:08:13.358Z"
     },
     {
       "ticker": "LREN3",
       "assetClass": "STOCK",
-      "price": 9.03,
-      "priceUpdatedAt": "2026-12-22T02:35:35.734Z"
+      "price": 8.8,
+      "priceUpdatedAt": "2026-12-23T01:08:08.572Z"
     },
     {
       "ticker": "MGLU3",
       "assetClass": "STOCK",
-      "price": 8.83,
-      "priceUpdatedAt": "2026-12-22T02:35:34.766Z"
+      "price": 8.68,
+      "priceUpdatedAt": "2026-12-23T01:08:07.718Z"
     },
     {
       "ticker": "MRFG3",
       "assetClass": "STOCK",
-      "price": 18.91,
-      "priceUpdatedAt": "2026-12-22T02:35:37.940Z"
+      "price": 18.14,
+      "priceUpdatedAt": "2026-12-23T01:08:09.933Z"
     },
     {
       "ticker": "PETR3",
       "assetClass": "STOCK",
-      "price": 46.8,
-      "priceUpdatedAt": "2026-12-22T02:35:36.486Z"
+      "price": 46.25,
+      "priceUpdatedAt": "2026-12-23T01:08:08.976Z"
     },
     {
       "ticker": "PETR4",
       "assetClass": "STOCK",
-      "price": 41.57,
-      "priceUpdatedAt": "2026-12-22T02:35:33.087Z"
+      "price": 40.8,
+      "priceUpdatedAt": "2026-12-23T01:08:06.293Z"
     },
     {
       "ticker": "PRIO3",
       "assetClass": "STOCK",
-      "price": 55.85,
-      "priceUpdatedAt": "2026-12-22T02:35:35.386Z"
+      "price": 56.75,
+      "priceUpdatedAt": "2026-12-23T01:08:08.090Z"
     },
     {
       "ticker": "RADL3",
       "assetClass": "STOCK",
-      "price": 16.07,
-      "priceUpdatedAt": "2026-12-22T02:35:36.919Z"
+      "price": 16.25,
+      "priceUpdatedAt": "2026-12-23T01:08:09.241Z"
     },
     {
       "ticker": "RDOR3",
       "assetClass": "STOCK",
-      "price": 36.85,
-      "priceUpdatedAt": "2026-12-22T02:35:38.477Z"
+      "price": 36.36,
+      "priceUpdatedAt": "2026-12-23T01:08:10.395Z"
     },
     {
       "ticker": "RENT3",
       "assetClass": "STOCK",
-      "price": 29.07,
-      "priceUpdatedAt": "2026-12-22T02:35:38.793Z"
+      "price": 29.02,
+      "priceUpdatedAt": "2026-12-23T01:08:10.677Z"
     },
     {
       "ticker": "SANB11",
       "assetClass": "STOCK",
-      "price": 26.4,
-      "priceUpdatedAt": "2026-12-22T02:35:39.951Z"
+      "price": 26.98,
+      "priceUpdatedAt": "2026-12-23T01:08:11.639Z"
     },
     {
       "ticker": "SAPR11",
       "assetClass": "STOCK",
-      "price": 34.65,
-      "priceUpdatedAt": "2026-12-22T02:35:40.434Z"
+      "price": 34.56,
+      "priceUpdatedAt": "2026-12-23T01:08:12.125Z"
     },
     {
       "ticker": "SBSP3",
       "assetClass": "STOCK",
-      "price": 27.92,
-      "priceUpdatedAt": "2026-12-22T02:35:38.911Z"
+      "price": 27.4,
+      "priceUpdatedAt": "2026-12-23T01:08:10.791Z"
     },
     {
       "ticker": "SMFT3",
       "assetClass": "STOCK",
-      "price": 20.05,
-      "priceUpdatedAt": "2026-12-22T02:35:38.253Z"
+      "price": 19.66,
+      "priceUpdatedAt": "2026-12-23T01:08:10.215Z"
     },
     {
       "ticker": "SUZB3",
       "assetClass": "STOCK",
-      "price": 47.87,
-      "priceUpdatedAt": "2026-12-22T02:35:39.611Z"
+      "price": 47.67,
+      "priceUpdatedAt": "2026-12-23T01:08:11.359Z"
     },
     {
       "ticker": "TAEE11",
       "assetClass": "STOCK",
-      "price": 39.02,
-      "priceUpdatedAt": "2026-12-22T02:35:41.280Z"
+      "price": 38.87,
+      "priceUpdatedAt": "2026-12-23T01:08:12.792Z"
     },
     {
       "ticker": "TOTS3",
       "assetClass": "STOCK",
-      "price": 31.8,
-      "priceUpdatedAt": "2026-12-22T02:35:38.580Z"
+      "price": 31.41,
+      "priceUpdatedAt": "2026-12-23T01:08:10.498Z"
     },
     {
       "ticker": "VALE3",
       "assetClass": "STOCK",
-      "price": 55.75,
-      "priceUpdatedAt": "2026-12-22T02:35:34.429Z"
+      "price": 54.94,
+      "priceUpdatedAt": "2026-12-23T01:08:07.442Z"
     },
     {
       "ticker": "VAMO3",
       "assetClass": "STOCK",
-      "price": 2.74,
-      "priceUpdatedAt": "2026-12-22T02:35:33.739Z"
+      "price": 2.87,
+      "priceUpdatedAt": "2026-12-23T01:08:06.874Z"
     },
     {
       "ticker": "VBBR3",
       "assetClass": "STOCK",
-      "price": 32.43,
-      "priceUpdatedAt": "2026-12-22T02:35:39.255Z"
+      "price": 32.1,
+      "priceUpdatedAt": "2026-12-23T01:08:11.078Z"
     },
     {
       "ticker": "VIVT3",
       "assetClass": "STOCK",
-      "price": 35.88,
-      "priceUpdatedAt": "2026-12-22T02:35:40.606Z"
+      "price": 35.89,
+      "priceUpdatedAt": "2026-12-23T01:08:12.212Z"
     },
     {
       "ticker": "WEGE3",
       "assetClass": "STOCK",
-      "price": 47.64,
-      "priceUpdatedAt": "2026-12-22T02:35:39.109Z"
+      "price": 46.93,
+      "priceUpdatedAt": "2026-12-23T01:08:10.965Z"
     },
     {
       "ticker": "ACWI11",
       "assetClass": "ETF",
       "price": 17.9,
-      "priceUpdatedAt": "2026-12-22T02:35:47.689Z"
+      "priceUpdatedAt": "2026-12-23T01:08:17.743Z"
     },
     {
       "ticker": "AUPO11",
       "assetClass": "ETF",
-      "price": 114.02,
-      "priceUpdatedAt": "2026-12-22T02:35:46.443Z"
+      "price": 114.01,
+      "priceUpdatedAt": "2026-12-23T01:08:16.779Z"
     },
     {
       "ticker": "B5P211",
       "assetClass": "ETF",
-      "price": 117.23,
-      "priceUpdatedAt": "2026-12-22T02:35:46.295Z"
+      "price": 117.35,
+      "priceUpdatedAt": "2026-12-23T01:08:16.552Z"
     },
     {
       "ticker": "BITH11",
       "assetClass": "ETF",
-      "price": 56.76,
-      "priceUpdatedAt": "2026-12-22T02:35:45.443Z"
+      "price": 59.85,
+      "priceUpdatedAt": "2026-12-23T01:08:15.890Z"
     },
     {
       "ticker": "BITI11",
       "assetClass": "ETF",
-      "price": 22.47,
-      "priceUpdatedAt": "2026-12-22T02:35:47.205Z"
+      "price": 23.69,
+      "priceUpdatedAt": "2026-12-23T01:08:17.428Z"
     },
     {
       "ticker": "BOVA11",
       "assetClass": "ETF",
-      "price": 165,
-      "priceUpdatedAt": "2026-12-22T02:35:42.936Z"
+      "price": 163.16,
+      "priceUpdatedAt": "2026-12-23T01:08:13.646Z"
     },
     {
       "ticker": "BOVV11",
       "assetClass": "ETF",
-      "price": 173.12,
-      "priceUpdatedAt": "2026-12-22T02:35:44.619Z"
+      "price": 171.73,
+      "priceUpdatedAt": "2026-12-23T01:08:15.112Z"
     },
     {
       "ticker": "BOVX11",
       "assetClass": "ETF",
-      "price": 17.23,
-      "priceUpdatedAt": "2026-12-22T02:35:43.602Z"
+      "price": 17.08,
+      "priceUpdatedAt": "2026-12-23T01:08:14.250Z"
     },
     {
       "ticker": "COIN11",
       "assetClass": "ETF",
-      "price": 25.49,
-      "priceUpdatedAt": "2026-12-22T02:35:44.129Z"
+      "price": 26.78,
+      "priceUpdatedAt": "2026-12-23T01:08:14.765Z"
     },
     {
       "ticker": "DEBB11",
       "assetClass": "ETF",
-      "price": 17.56,
-      "priceUpdatedAt": "2026-12-22T02:35:44.775Z"
+      "price": 17.58,
+      "priceUpdatedAt": "2026-12-23T01:08:15.327Z"
     },
     {
       "ticker": "DIVD11",
       "assetClass": "ETF",
-      "price": 57.53,
-      "priceUpdatedAt": "2026-12-22T02:35:51.181Z"
+      "price": 56.98,
+      "priceUpdatedAt": "2026-12-23T01:08:20.650Z"
     },
     {
       "ticker": "DIVO11",
       "assetClass": "ETF",
-      "price": 120.27,
-      "priceUpdatedAt": "2026-12-22T02:35:48.515Z"
+      "price": 119.13,
+      "priceUpdatedAt": "2026-12-23T01:08:18.574Z"
     },
     {
       "ticker": "DOLA11",
       "assetClass": "ETF",
-      "price": 11.35,
-      "priceUpdatedAt": "2026-12-22T02:35:46.639Z"
+      "price": 11.39,
+      "priceUpdatedAt": "2026-12-23T01:08:16.834Z"
     },
     {
       "ticker": "DVER11",
       "assetClass": "ETF",
-      "price": 12.13,
-      "priceUpdatedAt": "2026-12-22T02:35:46.100Z"
+      "price": 12.17,
+      "priceUpdatedAt": "2026-12-23T01:08:16.488Z"
     },
     {
       "ticker": "ETHE11",
       "assetClass": "ETF",
-      "price": 23.83,
-      "priceUpdatedAt": "2026-12-22T02:35:43.921Z"
+      "price": 24.87,
+      "priceUpdatedAt": "2026-12-23T01:08:14.533Z"
     },
     {
       "ticker": "ETHY11",
       "assetClass": "ETF",
-      "price": 36.68,
-      "priceUpdatedAt": "2026-12-22T02:35:48.809Z"
+      "price": 37.9,
+      "priceUpdatedAt": "2026-12-23T01:08:18.643Z"
     },
     {
       "ticker": "GOLD11",
       "assetClass": "ETF",
-      "price": 21.14,
-      "priceUpdatedAt": "2026-12-22T02:35:43.158Z"
+      "price": 21.07,
+      "priceUpdatedAt": "2026-12-23T01:08:13.862Z"
     },
     {
       "ticker": "HASH11",
       "assetClass": "ETF",
-      "price": 33.64,
-      "priceUpdatedAt": "2026-12-22T02:35:43.818Z"
+      "price": 35.2,
+      "priceUpdatedAt": "2026-12-23T01:08:14.478Z"
     },
     {
       "ticker": "HODL11",
       "assetClass": "ETF",
-      "price": 42.46,
-      "priceUpdatedAt": "2026-12-22T02:35:49.222Z"
+      "price": 44.68,
+      "priceUpdatedAt": "2026-12-23T01:08:19.146Z"
     },
     {
       "ticker": "HTEK11",
       "assetClass": "ETF",
-      "price": 90.09,
-      "priceUpdatedAt": "2026-12-22T02:35:50.233Z"
+      "price": 90.7,
+      "priceUpdatedAt": "2026-12-23T01:08:20.000Z"
     },
     {
       "ticker": "IB5M11",
       "assetClass": "ETF",
-      "price": 133.32,
-      "priceUpdatedAt": "2026-12-22T02:35:50.584Z"
+      "price": 133.25,
+      "priceUpdatedAt": "2026-12-23T01:08:20.296Z"
     },
     {
       "ticker": "IBOB11",
       "assetClass": "ETF",
-      "price": 138.1,
-      "priceUpdatedAt": "2026-12-22T02:35:50.481Z"
+      "price": 136.85,
+      "priceUpdatedAt": "2026-12-23T01:08:20.065Z"
     },
     {
       "ticker": "IMAB11",
       "assetClass": "ETF",
-      "price": 122.94,
-      "priceUpdatedAt": "2026-12-22T02:35:49.141Z"
+      "price": 123.3,
+      "priceUpdatedAt": "2026-12-23T01:08:18.925Z"
     },
     {
       "ticker": "IRFM11",
       "assetClass": "ETF",
-      "price": 109.16,
-      "priceUpdatedAt": "2026-12-22T02:35:49.551Z"
+      "price": 109.34,
+      "priceUpdatedAt": "2026-12-23T01:08:19.435Z"
     },
     {
       "ticker": "IVVB11",
       "assetClass": "ETF",
-      "price": 468.55,
-      "priceUpdatedAt": "2026-12-22T02:35:45.967Z"
+      "price": 467.93,
+      "priceUpdatedAt": "2026-12-23T01:08:16.274Z"
     },
     {
       "ticker": "LFTB11",
       "assetClass": "ETF",
-      "price": 130.84,
-      "priceUpdatedAt": "2026-12-22T02:35:43.251Z"
+      "price": 130.95,
+      "priceUpdatedAt": "2026-12-23T01:08:13.926Z"
     },
     {
       "ticker": "LFTS11",
       "assetClass": "ETF",
-      "price": 164.98,
-      "priceUpdatedAt": "2026-12-22T02:35:44.451Z"
+      "price": 165.07,
+      "priceUpdatedAt": "2026-12-23T01:08:15.051Z"
     },
     {
       "ticker": "NASD11",
       "assetClass": "ETF",
-      "price": 21.89,
-      "priceUpdatedAt": "2026-12-22T02:35:43.503Z"
+      "price": 21.69,
+      "priceUpdatedAt": "2026-12-23T01:08:14.180Z"
     },
     {
       "ticker": "NTNS11",
       "assetClass": "ETF",
-      "price": 71.06,
-      "priceUpdatedAt": "2026-12-22T02:35:48.894Z"
+      "price": 71.1,
+      "priceUpdatedAt": "2026-12-23T01:08:18.862Z"
     },
     {
       "ticker": "PACB11",
       "assetClass": "ETF",
-      "price": 11.57,
-      "priceUpdatedAt": "2026-12-22T02:35:46.991Z"
+      "price": 11.59,
+      "priceUpdatedAt": "2026-12-23T01:08:17.140Z"
     },
     {
       "ticker": "QBTC11",
       "assetClass": "ETF",
-      "price": 15.38,
-      "priceUpdatedAt": "2026-12-22T02:35:44.259Z"
+      "price": 16.16,
+      "priceUpdatedAt": "2026-12-23T01:08:14.824Z"
     },
     {
       "ticker": "QETH11",
       "assetClass": "ETF",
-      "price": 5.93,
-      "priceUpdatedAt": "2026-12-22T02:35:47.347Z"
+      "price": 6.01,
+      "priceUpdatedAt": "2026-12-23T01:08:17.436Z"
     },
     {
       "ticker": "QQQI11",
       "assetClass": "ETF",
-      "price": 96.5,
-      "priceUpdatedAt": "2026-12-22T02:35:50.157Z"
+      "price": 95.63,
+      "priceUpdatedAt": "2026-12-23T01:08:19.782Z"
     },
     {
       "ticker": "QSOL11",
       "assetClass": "ETF",
-      "price": 3.99,
-      "priceUpdatedAt": "2026-12-22T02:35:45.106Z"
+      "price": 4.1,
+      "priceUpdatedAt": "2026-12-23T01:08:15.607Z"
     },
     {
       "ticker": "REVE11",
       "assetClass": "ETF",
-      "price": 81.79,
-      "priceUpdatedAt": "2026-12-22T02:35:49.473Z"
+      "price": 82.77,
+      "priceUpdatedAt": "2026-12-23T01:08:19.205Z"
     },
     {
       "ticker": "SMAL11",
       "assetClass": "ETF",
-      "price": 100.51,
-      "priceUpdatedAt": "2026-12-22T02:35:42.613Z"
+      "price": 98.83,
+      "priceUpdatedAt": "2026-12-23T01:08:13.576Z"
     },
     {
       "ticker": "SOLH11",
       "assetClass": "ETF",
-      "price": 9,
-      "priceUpdatedAt": "2026-12-22T02:35:47.535Z"
+      "price": 9.34,
+      "priceUpdatedAt": "2026-12-23T01:08:17.722Z"
     },
     {
       "ticker": "SPXB11",
       "assetClass": "ETF",
-      "price": 18.34,
-      "priceUpdatedAt": "2026-12-22T02:35:50.908Z"
+      "price": 18.23,
+      "priceUpdatedAt": "2026-12-23T01:08:20.578Z"
     },
     {
       "ticker": "SPXI11",
       "assetClass": "ETF",
-      "price": 56.98,
-      "priceUpdatedAt": "2026-12-22T02:35:45.780Z"
+      "price": 56.85,
+      "priceUpdatedAt": "2026-12-23T01:08:16.193Z"
     },
     {
       "ticker": "SPXR11",
       "assetClass": "ETF",
-      "price": 73.78,
-      "priceUpdatedAt": "2026-12-22T02:35:45.627Z"
+      "price": 73.23,
+      "priceUpdatedAt": "2026-12-23T01:08:15.976Z"
     },
     {
       "ticker": "SPYI11",
       "assetClass": "ETF",
-      "price": 112.15,
-      "priceUpdatedAt": "2026-12-22T02:35:48.030Z"
+      "price": 111.83,
+      "priceUpdatedAt": "2026-12-23T01:08:18.051Z"
     },
     {
       "ticker": "TECK11",
       "assetClass": "ETF",
-      "price": 130.65,
-      "priceUpdatedAt": "2026-12-22T02:35:45.289Z"
+      "price": 129.4,
+      "priceUpdatedAt": "2026-12-23T01:08:15.688Z"
     },
     {
       "ticker": "USDB11",
       "assetClass": "ETF",
-      "price": 107.46,
-      "priceUpdatedAt": "2026-12-22T02:35:49.839Z"
+      "price": 107.59,
+      "priceUpdatedAt": "2026-12-23T01:08:19.499Z"
     },
     {
       "ticker": "USTK11",
       "assetClass": "ETF",
-      "price": 22.09,
-      "priceUpdatedAt": "2026-12-22T02:35:49.911Z"
+      "price": 21.64,
+      "priceUpdatedAt": "2026-12-23T01:08:19.714Z"
     },
     {
       "ticker": "UTEC11",
       "assetClass": "ETF",
-      "price": 29.28,
-      "priceUpdatedAt": "2026-12-22T02:35:47.875Z"
+      "price": 28.71,
+      "priceUpdatedAt": "2026-12-23T01:08:18.003Z"
     },
     {
       "ticker": "WRLD11",
       "assetClass": "ETF",
-      "price": 153.37,
-      "priceUpdatedAt": "2026-12-22T02:35:48.196Z"
+      "price": 153,
+      "priceUpdatedAt": "2026-12-23T01:08:18.290Z"
     },
     {
       "ticker": "XFIX11",
       "assetClass": "ETF",
-      "price": 12.53,
-      "priceUpdatedAt": "2026-12-22T02:35:50.830Z"
+      "price": 12.57,
+      "priceUpdatedAt": "2026-12-23T01:08:20.363Z"
     },
     {
       "ticker": "XINA11",
       "assetClass": "ETF",
-      "price": 6.88,
-      "priceUpdatedAt": "2026-12-22T02:35:44.950Z"
+      "price": 6.94,
+      "priceUpdatedAt": "2026-12-23T01:08:15.400Z"
     }
   ]
 }
