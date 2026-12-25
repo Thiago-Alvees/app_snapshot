@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:15:08.404Z",
+  "generatedAt": "2026-12-25T01:09:31.910Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1471,21 +1471,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563713&numSequencia=1088419&numVersao=1",
       "version": "1",
       "protocol": "021610IPE010920260173855826-82"
-    },
-    {
-      "id": "009512IPE270820260184420606-62:PETR4",
-      "ticker": "PETR4",
-      "assetClass": "STOCK",
-      "cvmCode": 9512,
-      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Petrobras informa sobre resgate de títulos globais",
-      "referenceDate": "2026-08-27T00:00:00.000Z",
-      "deliveredAt": "2026-08-27T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561840&numSequencia=1086546&numVersao=1",
-      "version": "1",
-      "protocol": "009512IPE270820260184420606-62"
     }
   ],
   "audit": {
@@ -1499,6 +1484,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 99
+    "itemsGenerated": 98
   }
 }
