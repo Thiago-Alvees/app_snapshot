@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "runDate": "2026-12-24",
+  "runDate": "2026-12-25",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-25T01:08:54.749Z",
-  "finishedAt": "2026-12-25T01:09:30.701Z",
-  "durationMs": 35952,
+  "startedAt": "2026-12-26T00:58:42.066Z",
+  "finishedAt": "2026-12-26T00:59:20.450Z",
+  "durationMs": 38384,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
-    "usedRequests": 188
+    "usedRequests": 192
   },
   "totals": {
     "processed": 171,
@@ -24,7 +24,7 @@
     "marketSnapshotPath": "data/latest/market-snapshot.json",
     "benchmarksPath": "data/latest/benchmarks.json",
     "manifestPath": "data/latest/manifest.json",
-    "logsPath": "data/logs/2026-12-24/update-market-snapshot.log.jsonl"
+    "logsPath": "data/logs/2026-12-25/update-market-snapshot.log.jsonl"
   },
   "errors": [
     {

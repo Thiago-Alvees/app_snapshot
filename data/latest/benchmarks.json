@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:08:54.750Z",
+  "generatedAt": "2026-12-26T00:58:42.067Z",
   "timezone": "America/Fortaleza",
-  "runDate": "2026-12-24",
+  "runDate": "2026-12-25",
   "provider": "brapi",
   "items": [
     {
@@ -10,20 +10,20 @@
       "symbol": "USDBRL",
       "pair": "USD-BRL",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:29.790Z",
+      "collectedAt": "2026-12-26T00:59:20.030Z",
       "asOf": "2026-12-24T14:08:38.000Z",
       "bid": 5.6772,
       "ask": 5.6779,
-      "change": 0.021,
-      "changePercent": 37.13,
+      "change": 0,
+      "changePercent": 0,
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:29.864Z",
+        "requestedAt": "2026-12-26T00:59:20.084Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/USDBRL.currency.json"
+        "path": "data/raw/2026-12-25/benchmarks/USDBRL.currency.json"
       }
     },
     {
@@ -31,7 +31,7 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:27.662Z",
+      "collectedAt": "2026-12-26T00:59:18.210Z",
       "asOf": null,
       "quote": {
         "price": 166987.44,
@@ -539,13 +539,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/^BVSP.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:29.144Z",
+        "requestedAt": "2026-12-26T00:59:18.381Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/IBOV.index.json"
+        "path": "data/raw/2026-12-25/benchmarks/IBOV.index.json"
       }
     },
     {
@@ -553,7 +553,7 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:28.555Z",
+      "collectedAt": "2026-12-26T00:59:19.274Z",
       "asOf": null,
       "quote": {
         "price": 11715.14,
@@ -1061,13 +1061,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IDIV.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:28.677Z",
+        "requestedAt": "2026-12-26T00:59:19.338Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/IDIV.index.json"
+        "path": "data/raw/2026-12-25/benchmarks/IDIV.index.json"
       }
     },
     {
@@ -1075,7 +1075,7 @@
       "category": "benchmark",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:27.511Z",
+      "collectedAt": "2026-12-26T00:59:18.168Z",
       "asOf": null,
       "quote": {
         "price": 3626.87,
@@ -1583,13 +1583,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IFIX.SA.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:27.725Z",
+        "requestedAt": "2026-12-26T00:59:19.526Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/IFIX.index.json"
+        "path": "data/raw/2026-12-25/benchmarks/IFIX.index.json"
       }
     },
     {
@@ -1597,7 +1597,7 @@
       "symbol": "IPCA",
       "country": "brazil",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:29.441Z",
+      "collectedAt": "2026-12-26T00:59:19.849Z",
       "lastValue": 4.82,
       "lastDate": "2026-11-01",
       "series": [
@@ -1647,13 +1647,13 @@
         }
       ],
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:29.491Z",
+        "requestedAt": "2026-12-26T00:59:19.902Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/IPCA.inflation.json"
+        "path": "data/raw/2026-12-25/benchmarks/IPCA.inflation.json"
       }
     },
     {
@@ -1661,14 +1661,10 @@
       "symbol": "CDI",
       "country": "brazil",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:28.979Z",
+      "collectedAt": "2026-12-26T00:59:19.637Z",
       "lastValue": 13.75,
-      "lastDate": "2026-12-24",
+      "lastDate": "2026-12-25",
       "series": [
-        {
-          "date": "2025-12-25",
-          "value": 15
-        },
         {
           "date": "2025-12-26",
           "value": 15
@@ -3124,16 +3120,20 @@
         {
           "date": "2026-12-24",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-25",
+          "value": 13.75
         }
       ],
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:30.332Z",
+        "requestedAt": "2026-12-26T00:59:19.696Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/benchmarks/CDI.primeRate.json"
+        "path": "data/raw/2026-12-25/benchmarks/CDI.primeRate.json"
       }
     }
   ]

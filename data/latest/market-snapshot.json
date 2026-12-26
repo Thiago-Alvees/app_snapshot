@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:08:54.750Z",
+  "generatedAt": "2026-12-26T00:58:42.067Z",
   "timezone": "America/Fortaleza",
-  "runDate": "2026-12-24",
+  "runDate": "2026-12-25",
   "provider": "brapi",
   "items": [
     {
@@ -10,7 +10,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.826Z",
+      "collectedAt": "2026-12-26T00:58:53.086Z",
       "asOf": null,
       "quote": {
         "price": 14.99,
@@ -518,13 +518,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ABEV3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:05.885Z",
+        "requestedAt": "2026-12-26T00:58:53.177Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ABEV3.json"
+        "path": "data/raw/2026-12-25/acao/ABEV3.json"
       }
     },
     {
@@ -532,7 +532,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.611Z",
+      "collectedAt": "2026-12-26T00:58:56.510Z",
       "asOf": null,
       "quote": {
         "price": 27.25,
@@ -1040,13 +1040,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ALOS3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:08.673Z",
+        "requestedAt": "2026-12-26T00:58:56.567Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ALOS3.json"
+        "path": "data/raw/2026-12-25/acao/ALOS3.json"
       }
     },
     {
@@ -1054,7 +1054,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:06.304Z",
+      "collectedAt": "2026-12-26T00:58:53.547Z",
       "asOf": null,
       "quote": {
         "price": 9.86,
@@ -1562,13 +1562,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ASAI3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.373Z",
+        "requestedAt": "2026-12-26T00:58:53.600Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ASAI3.json"
+        "path": "data/raw/2026-12-25/acao/ASAI3.json"
       }
     },
     {
@@ -1576,7 +1576,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:06.904Z",
+      "collectedAt": "2026-12-26T00:58:54.226Z",
       "asOf": null,
       "quote": {
         "price": 49.85,
@@ -2084,13 +2084,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AXIA3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.970Z",
+        "requestedAt": "2026-12-26T00:58:54.326Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/AXIA3.json"
+        "path": "data/raw/2026-12-25/acao/AXIA3.json"
       }
     },
     {
@@ -2098,7 +2098,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.005Z",
+      "collectedAt": "2026-12-26T00:58:55.842Z",
       "asOf": null,
       "quote": {
         "price": 50.42,
@@ -2606,13 +2606,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AXIA7.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:08.065Z",
+        "requestedAt": "2026-12-26T00:58:55.889Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/AXIA7.json"
+        "path": "data/raw/2026-12-25/acao/AXIA7.json"
       }
     },
     {
@@ -2620,7 +2620,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:04.358Z",
+      "collectedAt": "2026-12-26T00:58:50.913Z",
       "asOf": null,
       "quote": {
         "price": 15.35,
@@ -3128,13 +3128,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/B3SA3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.446Z",
+        "requestedAt": "2026-12-26T00:58:50.966Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/B3SA3.json"
+        "path": "data/raw/2026-12-25/acao/B3SA3.json"
       }
     },
     {
@@ -3142,7 +3142,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:06.186Z",
+      "collectedAt": "2026-12-26T00:58:53.475Z",
       "asOf": null,
       "quote": {
         "price": 14.44,
@@ -3650,13 +3650,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BBAS3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.245Z",
+        "requestedAt": "2026-12-26T00:58:53.536Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/BBAS3.json"
+        "path": "data/raw/2026-12-25/acao/BBAS3.json"
       }
     },
     {
@@ -3664,7 +3664,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.258Z",
+      "collectedAt": "2026-12-26T00:58:52.361Z",
       "asOf": null,
       "quote": {
         "price": 14.22,
@@ -4172,13 +4172,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BBDC4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:05.319Z",
+        "requestedAt": "2026-12-26T00:58:52.424Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/BBDC4.json"
+        "path": "data/raw/2026-12-25/acao/BBDC4.json"
       }
     },
     {
@@ -4186,7 +4186,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:11.331Z",
+      "collectedAt": "2026-12-26T00:58:59.737Z",
       "asOf": null,
       "quote": {
         "price": 36.26,
@@ -4694,13 +4694,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BBSE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:11.385Z",
+        "requestedAt": "2026-12-26T00:58:59.790Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/BBSE3.json"
+        "path": "data/raw/2026-12-25/acao/BBSE3.json"
       }
     },
     {
@@ -4708,7 +4708,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.377Z",
+      "collectedAt": "2026-12-26T00:58:58.705Z",
       "asOf": null,
       "quote": {
         "price": 54.89,
@@ -5216,13 +5216,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BPAC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:10.429Z",
+        "requestedAt": "2026-12-26T00:58:58.752Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/BPAC11.json"
+        "path": "data/raw/2026-12-25/acao/BPAC11.json"
       }
     },
     {
@@ -5230,7 +5230,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:06.671Z",
+      "collectedAt": "2026-12-26T00:58:53.898Z",
       "asOf": null,
       "quote": {
         "price": 10.75,
@@ -5738,13 +5738,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAV3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.744Z",
+        "requestedAt": "2026-12-26T00:58:53.966Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/BRAV3.json"
+        "path": "data/raw/2026-12-25/acao/BRAV3.json"
       }
     },
     {
@@ -5752,7 +5752,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:07.266Z",
+      "collectedAt": "2026-12-26T00:58:54.630Z",
       "asOf": null,
       "quote": {
         "price": 10.87,
@@ -6260,13 +6260,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CMIG4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:07.348Z",
+        "requestedAt": "2026-12-26T00:58:54.692Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/CMIG4.json"
+        "path": "data/raw/2026-12-25/acao/CMIG4.json"
       }
     },
     {
@@ -6274,7 +6274,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.211Z",
+      "collectedAt": "2026-12-26T00:59:01.299Z",
       "asOf": null,
       "quote": {
         "price": 42.28,
@@ -6782,13 +6782,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CPFE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.265Z",
+        "requestedAt": "2026-12-26T00:59:01.362Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/CPFE3.json"
+        "path": "data/raw/2026-12-25/acao/CPFE3.json"
       }
     },
     {
@@ -6796,7 +6796,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:04.550Z",
+      "collectedAt": "2026-12-26T00:58:51.263Z",
       "asOf": null,
       "quote": {
         "price": 15.2,
@@ -7304,13 +7304,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CPLE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.620Z",
+        "requestedAt": "2026-12-26T00:58:51.318Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/CPLE3.json"
+        "path": "data/raw/2026-12-25/acao/CPLE3.json"
       }
     },
     {
@@ -7318,7 +7318,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.102Z",
+      "collectedAt": "2026-12-26T00:58:52.001Z",
       "asOf": null,
       "quote": {
         "price": 3.11,
@@ -7826,13 +7826,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CSAN3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:05.180Z",
+        "requestedAt": "2026-12-26T00:58:52.056Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/CSAN3.json"
+        "path": "data/raw/2026-12-25/acao/CSAN3.json"
       }
     },
     {
@@ -7840,7 +7840,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:11.083Z",
+      "collectedAt": "2026-12-26T00:58:59.396Z",
       "asOf": null,
       "quote": {
         "price": 57.66,
@@ -8348,13 +8348,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CSMG3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:11.136Z",
+        "requestedAt": "2026-12-26T00:58:59.448Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/CSMG3.json"
+        "path": "data/raw/2026-12-25/acao/CSMG3.json"
       }
     },
     {
@@ -8362,7 +8362,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.561Z",
+      "collectedAt": "2026-12-26T00:59:01.665Z",
       "asOf": null,
       "quote": {
         "price": 49.85,
@@ -8870,13 +8870,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AXIA3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.621Z",
+        "requestedAt": "2026-12-26T00:59:01.740Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ELET3.json"
+        "path": "data/raw/2026-12-25/acao/ELET3.json"
       }
     },
     {
@@ -8884,7 +8884,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.722Z",
+      "collectedAt": "2026-12-26T00:59:02.033Z",
       "asOf": null,
       "quote": {
         "price": 49.85,
@@ -8911,13 +8911,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AXIA3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.783Z",
+        "requestedAt": "2026-12-26T00:59:02.093Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ELET6.json"
+        "path": "data/raw/2026-12-25/acao/ELET6.json"
       }
     },
     {
@@ -8925,7 +8925,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.730Z",
+      "collectedAt": "2026-12-26T00:58:59.046Z",
       "asOf": null,
       "quote": {
         "price": 115.47,
@@ -9433,13 +9433,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/EMBJ3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:10.785Z",
+        "requestedAt": "2026-12-26T00:58:59.105Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/EMBR3.json"
+        "path": "data/raw/2026-12-25/acao/EMBR3.json"
       }
     },
     {
@@ -9447,7 +9447,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.365Z",
+      "collectedAt": "2026-12-26T00:58:56.187Z",
       "asOf": null,
       "quote": {
         "price": 27.06,
@@ -9955,13 +9955,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ENEV3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:08.420Z",
+        "requestedAt": "2026-12-26T00:58:56.238Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ENEV3.json"
+        "path": "data/raw/2026-12-25/acao/ENEV3.json"
       }
     },
     {
@@ -9969,7 +9969,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.030Z",
+      "collectedAt": "2026-12-26T00:59:00.934Z",
       "asOf": null,
       "quote": {
         "price": 49.94,
@@ -10477,13 +10477,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ENGI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.081Z",
+        "requestedAt": "2026-12-26T00:59:00.990Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ENGI11.json"
+        "path": "data/raw/2026-12-25/acao/ENGI11.json"
       }
     },
     {
@@ -10491,7 +10491,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.974Z",
+      "collectedAt": "2026-12-26T00:58:56.873Z",
       "asOf": null,
       "quote": {
         "price": 34.98,
@@ -10999,13 +10999,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/EQTL3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.026Z",
+        "requestedAt": "2026-12-26T00:58:58.052Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/EQTL3.json"
+        "path": "data/raw/2026-12-25/acao/EQTL3.json"
       }
     },
     {
@@ -11013,7 +11013,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.237Z",
+      "collectedAt": "2026-12-26T00:58:56.145Z",
       "asOf": null,
       "quote": {
         "price": 24.74,
@@ -11521,13 +11521,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/GGBR4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:08.310Z",
+        "requestedAt": "2026-12-26T00:58:56.207Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/GGBR4.json"
+        "path": "data/raw/2026-12-25/acao/GGBR4.json"
       }
     },
     {
@@ -11535,7 +11535,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:04.744Z",
+      "collectedAt": "2026-12-26T00:58:51.270Z",
       "asOf": null,
       "quote": {
         "price": 12.82,
@@ -12043,13 +12043,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ITSA4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.802Z",
+        "requestedAt": "2026-12-26T00:58:52.550Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ITSA4.json"
+        "path": "data/raw/2026-12-25/acao/ITSA4.json"
       }
     },
     {
@@ -12057,7 +12057,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.479Z",
+      "collectedAt": "2026-12-26T00:58:52.726Z",
       "asOf": null,
       "quote": {
         "price": 39.23,
@@ -12565,13 +12565,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:05.530Z",
+        "requestedAt": "2026-12-26T00:58:52.779Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/ITUB4.json"
+        "path": "data/raw/2026-12-25/acao/ITUB4.json"
       }
     },
     {
@@ -12579,7 +12579,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.914Z",
+      "collectedAt": "2026-12-26T00:59:02.388Z",
       "asOf": null,
       "quote": {
         "price": 77.11,
@@ -12590,7 +12590,7 @@
         "dayHigh": 78.1,
         "dayLow": 76.84,
         "volume": 984890,
-        "marketCap": 83782391363.8936,
+        "marketCap": 84011938442.80861,
         "currency": "BRL"
       },
       "stats": {
@@ -13087,13 +13087,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/JBSS32.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.970Z",
+        "requestedAt": "2026-12-26T00:59:02.449Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/JBSS3.json"
+        "path": "data/raw/2026-12-25/acao/JBSS3.json"
       }
     },
     {
@@ -13101,7 +13101,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.077Z",
+      "collectedAt": "2026-12-26T00:59:02.767Z",
       "asOf": null,
       "quote": {
         "price": 14.06,
@@ -13609,13 +13609,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/KLBN11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:13.130Z",
+        "requestedAt": "2026-12-26T00:59:02.820Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/KLBN11.json"
+        "path": "data/raw/2026-12-25/acao/KLBN11.json"
       }
     },
     {
@@ -13623,7 +13623,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:07.042Z",
+      "collectedAt": "2026-12-26T00:58:54.263Z",
       "asOf": null,
       "quote": {
         "price": 8.62,
@@ -14131,13 +14131,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/LREN3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:07.104Z",
+        "requestedAt": "2026-12-26T00:58:55.450Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/LREN3.json"
+        "path": "data/raw/2026-12-25/acao/LREN3.json"
       }
     },
     {
@@ -14145,7 +14145,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.960Z",
+      "collectedAt": "2026-12-26T00:58:53.193Z",
       "asOf": null,
       "quote": {
         "price": 8.96,
@@ -14653,13 +14653,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.008Z",
+        "requestedAt": "2026-12-26T00:58:53.248Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/MGLU3.json"
+        "path": "data/raw/2026-12-25/acao/MGLU3.json"
       }
     },
     {
@@ -14667,7 +14667,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:08.718Z",
+      "collectedAt": "2026-12-26T00:58:56.530Z",
       "asOf": null,
       "quote": {
         "price": 18.49,
@@ -15175,13 +15175,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MBRF3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:08.772Z",
+        "requestedAt": "2026-12-26T00:58:56.578Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/MRFG3.json"
+        "path": "data/raw/2026-12-25/acao/MRFG3.json"
       }
     },
     {
@@ -15189,7 +15189,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:07.644Z",
+      "collectedAt": "2026-12-26T00:58:55.485Z",
       "asOf": null,
       "quote": {
         "price": 46.35,
@@ -15697,13 +15697,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PETR3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:07.705Z",
+        "requestedAt": "2026-12-26T00:58:55.547Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/PETR3.json"
+        "path": "data/raw/2026-12-25/acao/PETR3.json"
       }
     },
     {
@@ -15711,7 +15711,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:04.211Z",
+      "collectedAt": "2026-12-26T00:58:50.886Z",
       "asOf": null,
       "quote": {
         "price": 41.04,
@@ -16219,13 +16219,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.256Z",
+        "requestedAt": "2026-12-26T00:58:50.946Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/PETR4.json"
+        "path": "data/raw/2026-12-25/acao/PETR4.json"
       }
     },
     {
@@ -16233,7 +16233,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:06.544Z",
+      "collectedAt": "2026-12-26T00:58:53.840Z",
       "asOf": null,
       "quote": {
         "price": 56.53,
@@ -16741,13 +16741,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PRIO3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:06.606Z",
+        "requestedAt": "2026-12-26T00:58:53.900Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/PRIO3.json"
+        "path": "data/raw/2026-12-25/acao/PRIO3.json"
       }
     },
     {
@@ -16755,7 +16755,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:07.885Z",
+      "collectedAt": "2026-12-26T00:58:55.752Z",
       "asOf": null,
       "quote": {
         "price": 16.03,
@@ -17263,13 +17263,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RADL3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:07.939Z",
+        "requestedAt": "2026-12-26T00:58:55.826Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/RADL3.json"
+        "path": "data/raw/2026-12-25/acao/RADL3.json"
       }
     },
     {
@@ -17277,7 +17277,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:09.320Z",
+      "collectedAt": "2026-12-26T00:58:57.225Z",
       "asOf": null,
       "quote": {
         "price": 36.64,
@@ -17785,13 +17785,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RDOR3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.372Z",
+        "requestedAt": "2026-12-26T00:58:57.278Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/RDOR3.json"
+        "path": "data/raw/2026-12-25/acao/RDOR3.json"
       }
     },
     {
@@ -17799,7 +17799,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:09.670Z",
+      "collectedAt": "2026-12-26T00:58:57.931Z",
       "asOf": null,
       "quote": {
         "price": 29.27,
@@ -18307,13 +18307,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RENT3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.727Z",
+        "requestedAt": "2026-12-26T00:58:57.989Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/RENT3.json"
+        "path": "data/raw/2026-12-25/acao/RENT3.json"
       }
     },
     {
@@ -18321,7 +18321,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.978Z",
+      "collectedAt": "2026-12-26T00:58:59.377Z",
       "asOf": null,
       "quote": {
         "price": 27,
@@ -18829,13 +18829,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SANB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:11.036Z",
+        "requestedAt": "2026-12-26T00:58:59.433Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/SANB11.json"
+        "path": "data/raw/2026-12-25/acao/SANB11.json"
       }
     },
     {
@@ -18843,7 +18843,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:11.437Z",
+      "collectedAt": "2026-12-26T00:58:59.743Z",
       "asOf": null,
       "quote": {
         "price": 34.05,
@@ -19351,13 +19351,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SAPR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:11.488Z",
+        "requestedAt": "2026-12-26T00:59:01.001Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/SAPR11.json"
+        "path": "data/raw/2026-12-25/acao/SAPR11.json"
       }
     },
     {
@@ -19365,7 +19365,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:09.773Z",
+      "collectedAt": "2026-12-26T00:58:58.281Z",
       "asOf": null,
       "quote": {
         "price": 27.57,
@@ -19873,13 +19873,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SBSP3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.831Z",
+        "requestedAt": "2026-12-26T00:58:58.367Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/SBSP3.json"
+        "path": "data/raw/2026-12-25/acao/SBSP3.json"
       }
     },
     {
@@ -19887,7 +19887,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:09.074Z",
+      "collectedAt": "2026-12-26T00:58:56.874Z",
       "asOf": null,
       "quote": {
         "price": 19.87,
@@ -20395,13 +20395,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SMFT3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.123Z",
+        "requestedAt": "2026-12-26T00:58:56.926Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/SMFT3.json"
+        "path": "data/raw/2026-12-25/acao/SMFT3.json"
       }
     },
     {
@@ -20409,7 +20409,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.473Z",
+      "collectedAt": "2026-12-26T00:58:59.023Z",
       "asOf": null,
       "quote": {
         "price": 48.37,
@@ -20917,13 +20917,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SUZB3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:10.687Z",
+        "requestedAt": "2026-12-26T00:58:59.080Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/SUZB3.json"
+        "path": "data/raw/2026-12-25/acao/SUZB3.json"
       }
     },
     {
@@ -20931,7 +20931,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:12.378Z",
+      "collectedAt": "2026-12-26T00:59:01.315Z",
       "asOf": null,
       "quote": {
         "price": 38.96,
@@ -21439,13 +21439,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/TAEE11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:12.425Z",
+        "requestedAt": "2026-12-26T00:59:02.466Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/TAEE11.json"
+        "path": "data/raw/2026-12-25/acao/TAEE11.json"
       }
     },
     {
@@ -21453,7 +21453,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:09.423Z",
+      "collectedAt": "2026-12-26T00:58:57.573Z",
       "asOf": null,
       "quote": {
         "price": 31.09,
@@ -21961,13 +21961,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/TOTS3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:09.478Z",
+        "requestedAt": "2026-12-26T00:58:57.634Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/TOTS3.json"
+        "path": "data/raw/2026-12-25/acao/TOTS3.json"
       }
     },
     {
@@ -21975,7 +21975,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:05.616Z",
+      "collectedAt": "2026-12-26T00:58:52.844Z",
       "asOf": null,
       "quote": {
         "price": 55.1,
@@ -22483,13 +22483,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VALE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:05.665Z",
+        "requestedAt": "2026-12-26T00:58:52.888Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/VALE3.json"
+        "path": "data/raw/2026-12-25/acao/VALE3.json"
       }
     },
     {
@@ -22497,7 +22497,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:04.917Z",
+      "collectedAt": "2026-12-26T00:58:51.637Z",
       "asOf": null,
       "quote": {
         "price": 2.94,
@@ -23005,13 +23005,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VAMO3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.965Z",
+        "requestedAt": "2026-12-26T00:58:51.697Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/VAMO3.json"
+        "path": "data/raw/2026-12-25/acao/VAMO3.json"
       }
     },
     {
@@ -23019,7 +23019,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.126Z",
+      "collectedAt": "2026-12-26T00:58:58.666Z",
       "asOf": null,
       "quote": {
         "price": 32.1,
@@ -23527,13 +23527,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VBBR3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:10.179Z",
+        "requestedAt": "2026-12-26T00:58:58.725Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/VBBR3.json"
+        "path": "data/raw/2026-12-25/acao/VBBR3.json"
       }
     },
     {
@@ -23541,7 +23541,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:11.679Z",
+      "collectedAt": "2026-12-26T00:59:00.107Z",
       "asOf": null,
       "quote": {
         "price": 36.1,
@@ -24049,13 +24049,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VIVT3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:11.730Z",
+        "requestedAt": "2026-12-26T00:59:00.170Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/VIVT3.json"
+        "path": "data/raw/2026-12-25/acao/VIVT3.json"
       }
     },
     {
@@ -24063,7 +24063,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:10.027Z",
+      "collectedAt": "2026-12-26T00:58:58.352Z",
       "asOf": null,
       "quote": {
         "price": 47.09,
@@ -24571,13 +24571,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/WEGE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:10.080Z",
+        "requestedAt": "2026-12-26T00:58:58.408Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/acao/WEGE3.json"
+        "path": "data/raw/2026-12-25/acao/WEGE3.json"
       }
     },
     {
@@ -24585,7 +24585,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:22.856Z",
+      "collectedAt": "2026-12-26T00:59:13.461Z",
       "asOf": null,
       "quote": {
         "price": 96.52,
@@ -24596,7 +24596,7 @@
         "dayHigh": 97.12,
         "dayLow": 96.34,
         "volume": 555327,
-        "marketCap": 28162166682297.676,
+        "marketCap": 28444730593708.945,
         "currency": "BRL"
       },
       "stats": {
@@ -25093,13 +25093,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AAPL34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.912Z",
+        "requestedAt": "2026-12-26T00:59:13.514Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/AAPL34.json"
+        "path": "data/raw/2026-12-25/bdr/AAPL34.json"
       }
     },
     {
@@ -25107,7 +25107,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:23.206Z",
+      "collectedAt": "2026-12-26T00:59:13.820Z",
       "asOf": null,
       "quote": {
         "price": 76.99,
@@ -25118,7 +25118,7 @@
         "dayHigh": 77.6,
         "dayLow": 76.3,
         "volume": 319935,
-        "marketCap": 16720892123769.102,
+        "marketCap": 16789753086262.74,
         "currency": "BRL"
       },
       "stats": {
@@ -25615,13 +25615,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AMZO34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:23.255Z",
+        "requestedAt": "2026-12-26T00:59:13.880Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/AMZO34.json"
+        "path": "data/raw/2026-12-25/bdr/AMZO34.json"
       }
     },
     {
@@ -25629,7 +25629,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:26.322Z",
+      "collectedAt": "2026-12-26T00:59:17.285Z",
       "asOf": null,
       "quote": {
         "price": 17.08,
@@ -25640,7 +25640,7 @@
         "dayHigh": 17.3,
         "dayLow": 16.99,
         "volume": 137052,
-        "marketCap": 1205837538375.4998,
+        "marketCap": 1204609216688.6543,
         "currency": "BRL"
       },
       "stats": {
@@ -26137,13 +26137,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BABA34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:26.373Z",
+        "requestedAt": "2026-12-26T00:59:17.332Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/BABA34.json"
+        "path": "data/raw/2026-12-25/bdr/BABA34.json"
       }
     },
     {
@@ -26151,7 +26151,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:24.339Z",
+      "collectedAt": "2026-12-26T00:59:14.996Z",
       "asOf": null,
       "quote": {
         "price": 50.51,
@@ -26162,7 +26162,7 @@
         "dayHigh": 51,
         "dayLow": 49.7,
         "volume": 29082,
-        "marketCap": 1304366309603.8481,
+        "marketCap": 1317968343635.334,
         "currency": "BRL"
       },
       "stats": {
@@ -26659,13 +26659,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DISB34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:24.395Z",
+        "requestedAt": "2026-12-26T00:59:15.051Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/DISB34.json"
+        "path": "data/raw/2026-12-25/bdr/DISB34.json"
       }
     },
     {
@@ -26673,7 +26673,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:23.381Z",
+      "collectedAt": "2026-12-26T00:59:14.088Z",
       "asOf": null,
       "quote": {
         "price": 136.5,
@@ -26684,7 +26684,7 @@
         "dayHigh": 137.61,
         "dayLow": 135.2,
         "volume": 213090,
-        "marketCap": 19897650876694.96,
+        "marketCap": 20157043329501.7,
         "currency": "BRL"
       },
       "stats": {
@@ -27181,13 +27181,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/GOGL34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:23.436Z",
+        "requestedAt": "2026-12-26T00:59:14.139Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/GOGL34.json"
+        "path": "data/raw/2026-12-25/bdr/GOGL34.json"
       }
     },
     {
@@ -27195,7 +27195,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:25.488Z",
+      "collectedAt": "2026-12-26T00:59:16.415Z",
       "asOf": null,
       "quote": {
         "price": 96,
@@ -27206,7 +27206,7 @@
         "dayHigh": 96.81,
         "dayLow": 96,
         "volume": 4746,
-        "marketCap": 3489987054759.4795,
+        "marketCap": 3513637186534.5415,
         "currency": "BRL"
       },
       "stats": {
@@ -27703,13 +27703,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/JNJB34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:26.696Z",
+        "requestedAt": "2026-12-26T00:59:16.473Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/JNJB34.json"
+        "path": "data/raw/2026-12-25/bdr/JNJB34.json"
       }
     },
     {
@@ -27717,7 +27717,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:25.093Z",
+      "collectedAt": "2026-12-26T00:59:15.720Z",
       "asOf": null,
       "quote": {
         "price": 80.38,
@@ -27728,7 +27728,7 @@
         "dayHigh": 81.06,
         "dayLow": 80.09,
         "volume": 3579,
-        "marketCap": 1137723370826.2593,
+        "marketCap": 1147119988131.3704,
         "currency": "BRL"
       },
       "stats": {
@@ -28225,13 +28225,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MCDC34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:25.192Z",
+        "requestedAt": "2026-12-26T00:59:17.042Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/MCDC34.json"
+        "path": "data/raw/2026-12-25/bdr/MCDC34.json"
       }
     },
     {
@@ -28239,7 +28239,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:23.030Z",
+      "collectedAt": "2026-12-26T00:59:13.710Z",
       "asOf": null,
       "quote": {
         "price": 108.09,
@@ -28250,7 +28250,7 @@
         "dayHigh": 108.89,
         "dayLow": 107.26,
         "volume": 490652,
-        "marketCap": 19341306349100.168,
+        "marketCap": 19622225930005.664,
         "currency": "BRL"
       },
       "stats": {
@@ -28747,13 +28747,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MSFT34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:23.086Z",
+        "requestedAt": "2026-12-26T00:59:13.792Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/MSFT34.json"
+        "path": "data/raw/2026-12-25/bdr/MSFT34.json"
       }
     },
     {
@@ -28761,7 +28761,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:24.078Z",
+      "collectedAt": "2026-12-26T00:59:14.810Z",
       "asOf": null,
       "quote": {
         "price": 7.27,
@@ -28772,7 +28772,7 @@
         "dayHigh": 7.34,
         "dayLow": 7.16,
         "volume": 1301107,
-        "marketCap": 1504723370848.8967,
+        "marketCap": 1525107126698.7544,
         "currency": "BRL"
       },
       "stats": {
@@ -29269,13 +29269,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/NFLX34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:24.129Z",
+        "requestedAt": "2026-12-26T00:59:14.889Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/NFLX34.json"
+        "path": "data/raw/2026-12-25/bdr/NFLX34.json"
       }
     },
     {
@@ -29283,7 +29283,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:23.729Z",
+      "collectedAt": "2026-12-26T00:59:14.455Z",
       "asOf": null,
       "quote": {
         "price": 16.45,
@@ -29294,7 +29294,7 @@
         "dayHigh": 16.56,
         "dayLow": 15.76,
         "volume": 17857572,
-        "marketCap": 19125296782150.535,
+        "marketCap": 19274745435702.152,
         "currency": "BRL"
       },
       "stats": {
@@ -29791,13 +29791,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/NVDC34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:23.780Z",
+        "requestedAt": "2026-12-26T00:59:14.507Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/NVDC34.json"
+        "path": "data/raw/2026-12-25/bdr/NVDC34.json"
       }
     },
     {
@@ -29805,7 +29805,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:24.692Z",
+      "collectedAt": "2026-12-26T00:59:15.369Z",
       "asOf": null,
       "quote": {
         "price": 110.83,
@@ -29816,7 +29816,7 @@
         "dayHigh": 111.7,
         "dayLow": 109.52,
         "volume": 32627,
-        "marketCap": 2093320017617.4304,
+        "marketCap": 2133970687049.83,
         "currency": "BRL"
       },
       "stats": {
@@ -30313,13 +30313,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ORCL34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:24.744Z",
+        "requestedAt": "2026-12-26T00:59:15.424Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/ORCL34.json"
+        "path": "data/raw/2026-12-25/bdr/ORCL34.json"
       }
     },
     {
@@ -30327,7 +30327,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:25.037Z",
+      "collectedAt": "2026-12-26T00:59:15.713Z",
       "asOf": null,
       "quote": {
         "price": 15.91,
@@ -30338,7 +30338,7 @@
         "dayHigh": 15.94,
         "dayLow": 15.6,
         "volume": 1094,
-        "marketCap": 265227737334.4652,
+        "marketCap": 268905633805.2095,
         "currency": "BRL"
       },
       "stats": {
@@ -30835,13 +30835,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PYPL34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:25.136Z",
+        "requestedAt": "2026-12-26T00:59:15.767Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/PYPL34.json"
+        "path": "data/raw/2026-12-25/bdr/PYPL34.json"
       }
     },
     {
@@ -30849,7 +30849,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:23.555Z",
+      "collectedAt": "2026-12-26T00:59:14.173Z",
       "asOf": null,
       "quote": {
         "price": 69.36,
@@ -30860,7 +30860,7 @@
         "dayHigh": 69.7,
         "dayLow": 68.12,
         "volume": 765227,
-        "marketCap": 8814180453033.389,
+        "marketCap": 8807980220968.29,
         "currency": "BRL"
       },
       "stats": {
@@ -31357,13 +31357,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/TSLA34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:23.606Z",
+        "requestedAt": "2026-12-26T00:59:14.226Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/TSLA34.json"
+        "path": "data/raw/2026-12-25/bdr/TSLA34.json"
       }
     },
     {
@@ -31371,7 +31371,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:25.435Z",
+      "collectedAt": "2026-12-26T00:59:16.062Z",
       "asOf": null,
       "quote": {
         "price": 125.76,
@@ -31382,7 +31382,7 @@
         "dayHigh": 125.76,
         "dayLow": 124.33,
         "volume": 12803,
-        "marketCap": 4621835008205.999,
+        "marketCap": 4694223836217.44,
         "currency": "BRL"
       },
       "stats": {
@@ -31879,13 +31879,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VISA34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:25.535Z",
+        "requestedAt": "2026-12-26T00:59:16.110Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/VISA34.json"
+        "path": "data/raw/2026-12-25/bdr/VISA34.json"
       }
     },
     {
@@ -31893,7 +31893,7 @@
       "category": "bdr",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:27.153Z",
+      "collectedAt": "2026-12-26T00:59:17.861Z",
       "asOf": null,
       "quote": {
         "price": 43.49,
@@ -31904,7 +31904,7 @@
         "dayHigh": 43.8,
         "dayLow": 43.46,
         "volume": 165649,
-        "marketCap": 5527692636774.193,
+        "marketCap": 5591803019501.698,
         "currency": "BRL"
       },
       "stats": {
@@ -32401,13 +32401,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/WALM34.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:27.360Z",
+        "requestedAt": "2026-12-26T00:59:17.913Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/bdr/WALM34.json"
+        "path": "data/raw/2026-12-25/bdr/WALM34.json"
       }
     },
     {
@@ -32415,7 +32415,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:19.107Z",
+      "collectedAt": "2026-12-26T00:59:09.161Z",
       "asOf": null,
       "quote": {
         "price": 18.02,
@@ -32923,13 +32923,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ACWI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:19.166Z",
+        "requestedAt": "2026-12-26T00:59:09.225Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/ACWI11.json"
+        "path": "data/raw/2026-12-25/etf/ACWI11.json"
       }
     },
     {
@@ -32937,7 +32937,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:17.165Z",
+      "collectedAt": "2026-12-26T00:59:07.482Z",
       "asOf": null,
       "quote": {
         "price": 114.1,
@@ -32955,7 +32955,7 @@
         "pe": null,
         "eps": 0,
         "week52High": 115,
-        "week52Low": 100.3
+        "week52Low": 100.45
       },
       "history3m": [
         {
@@ -33445,13 +33445,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/AUPO11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:17.220Z",
+        "requestedAt": "2026-12-26T00:59:07.544Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/AUPO11.json"
+        "path": "data/raw/2026-12-25/etf/AUPO11.json"
       }
     },
     {
@@ -33459,7 +33459,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.951Z",
+      "collectedAt": "2026-12-26T00:59:07.279Z",
       "asOf": null,
       "quote": {
         "price": 117.58,
@@ -33967,13 +33967,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/B5P211.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:17.003Z",
+        "requestedAt": "2026-12-26T00:59:07.344Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/B5P211.json"
+        "path": "data/raw/2026-12-25/etf/B5P211.json"
       }
     },
     {
@@ -33981,7 +33981,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.109Z",
+      "collectedAt": "2026-12-26T00:59:06.396Z",
       "asOf": null,
       "quote": {
         "price": 59.89,
@@ -34489,13 +34489,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BITH11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:16.159Z",
+        "requestedAt": "2026-12-26T00:59:06.470Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/BITH11.json"
+        "path": "data/raw/2026-12-25/etf/BITH11.json"
       }
     },
     {
@@ -34503,7 +34503,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:18.020Z",
+      "collectedAt": "2026-12-26T00:59:08.394Z",
       "asOf": null,
       "quote": {
         "price": 23.93,
@@ -35011,13 +35011,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BITI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:18.074Z",
+        "requestedAt": "2026-12-26T00:59:09.736Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/BITI11.json"
+        "path": "data/raw/2026-12-25/etf/BITI11.json"
       }
     },
     {
@@ -35025,7 +35025,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.426Z",
+      "collectedAt": "2026-12-26T00:59:03.125Z",
       "asOf": null,
       "quote": {
         "price": 164.69,
@@ -35043,7 +35043,7 @@
         "pe": null,
         "eps": 0,
         "week52High": 207,
-        "week52Low": 156.22
+        "week52Low": 156.67
       },
       "history3m": [
         {
@@ -35533,13 +35533,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BOVA11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:13.477Z",
+        "requestedAt": "2026-12-26T00:59:03.178Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/BOVA11.json"
+        "path": "data/raw/2026-12-25/etf/BOVA11.json"
       }
     },
     {
@@ -35547,7 +35547,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.188Z",
+      "collectedAt": "2026-12-26T00:59:05.457Z",
       "asOf": null,
       "quote": {
         "price": 172.85,
@@ -36055,13 +36055,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BOVV11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.248Z",
+        "requestedAt": "2026-12-26T00:59:05.519Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/BOVV11.json"
+        "path": "data/raw/2026-12-25/etf/BOVV11.json"
       }
     },
     {
@@ -36069,7 +36069,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:14.114Z",
+      "collectedAt": "2026-12-26T00:59:04.198Z",
       "asOf": null,
       "quote": {
         "price": 17.2,
@@ -36087,7 +36087,7 @@
         "pe": null,
         "eps": 0,
         "week52High": 21.73,
-        "week52Low": 16.28
+        "week52Low": 16.34
       },
       "history3m": [
         {
@@ -36577,13 +36577,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BOVX11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.169Z",
+        "requestedAt": "2026-12-26T00:59:04.252Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/BOVX11.json"
+        "path": "data/raw/2026-12-25/etf/BOVX11.json"
       }
     },
     {
@@ -36591,7 +36591,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:14.700Z",
+      "collectedAt": "2026-12-26T00:59:04.918Z",
       "asOf": null,
       "quote": {
         "price": 26.89,
@@ -37099,13 +37099,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/COIN11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.748Z",
+        "requestedAt": "2026-12-26T00:59:04.972Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/COIN11.json"
+        "path": "data/raw/2026-12-25/etf/COIN11.json"
       }
     },
     {
@@ -37113,7 +37113,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.403Z",
+      "collectedAt": "2026-12-26T00:59:05.665Z",
       "asOf": null,
       "quote": {
         "price": 17.57,
@@ -37131,7 +37131,7 @@
         "pe": null,
         "eps": 0,
         "week52High": 17.6,
-        "week52Low": 15.51
+        "week52Low": 15.54
       },
       "history3m": [
         {
@@ -37621,13 +37621,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DEBB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.459Z",
+        "requestedAt": "2026-12-26T00:59:05.724Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/DEBB11.json"
+        "path": "data/raw/2026-12-25/etf/DEBB11.json"
       }
     },
     {
@@ -37635,7 +37635,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:22.686Z",
+      "collectedAt": "2026-12-26T00:59:13.355Z",
       "asOf": null,
       "quote": {
         "price": 57.29,
@@ -38143,13 +38143,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DIVD11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.733Z",
+        "requestedAt": "2026-12-26T00:59:13.405Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/DIVD11.json"
+        "path": "data/raw/2026-12-25/etf/DIVD11.json"
       }
     },
     {
@@ -38157,7 +38157,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:19.978Z",
+      "collectedAt": "2026-12-26T00:59:10.426Z",
       "asOf": null,
       "quote": {
         "price": 119.54,
@@ -38665,13 +38665,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DIVO11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.049Z",
+        "requestedAt": "2026-12-26T00:59:10.508Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/DIVO11.json"
+        "path": "data/raw/2026-12-25/etf/DIVO11.json"
       }
     },
     {
@@ -38679,7 +38679,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:17.302Z",
+      "collectedAt": "2026-12-26T00:59:07.643Z",
       "asOf": null,
       "quote": {
         "price": 11.4,
@@ -39187,13 +39187,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DOLA11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:17.356Z",
+        "requestedAt": "2026-12-26T00:59:07.707Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/DOLA11.json"
+        "path": "data/raw/2026-12-25/etf/DOLA11.json"
       }
     },
     {
@@ -39201,7 +39201,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.819Z",
+      "collectedAt": "2026-12-26T00:59:07.125Z",
       "asOf": null,
       "quote": {
         "price": 12.16,
@@ -39709,13 +39709,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/DVER11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:16.870Z",
+        "requestedAt": "2026-12-26T00:59:07.177Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/DVER11.json"
+        "path": "data/raw/2026-12-25/etf/DVER11.json"
       }
     },
     {
@@ -39723,7 +39723,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:14.468Z",
+      "collectedAt": "2026-12-26T00:59:04.724Z",
       "asOf": null,
       "quote": {
         "price": 24.95,
@@ -40231,13 +40231,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ETHE11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.528Z",
+        "requestedAt": "2026-12-26T00:59:04.787Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/ETHE11.json"
+        "path": "data/raw/2026-12-25/etf/ETHE11.json"
       }
     },
     {
@@ -40245,7 +40245,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:20.240Z",
+      "collectedAt": "2026-12-26T00:59:10.714Z",
       "asOf": null,
       "quote": {
         "price": 38.09,
@@ -40753,13 +40753,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ETHY11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.287Z",
+        "requestedAt": "2026-12-26T00:59:10.777Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/ETHY11.json"
+        "path": "data/raw/2026-12-25/etf/ETHY11.json"
       }
     },
     {
@@ -40767,7 +40767,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.628Z",
+      "collectedAt": "2026-12-26T00:59:03.131Z",
       "asOf": null,
       "quote": {
         "price": 21.2,
@@ -41275,13 +41275,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/GOLD11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:13.685Z",
+        "requestedAt": "2026-12-26T00:59:04.401Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/GOLD11.json"
+        "path": "data/raw/2026-12-25/etf/GOLD11.json"
       }
     },
     {
@@ -41289,7 +41289,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:14.334Z",
+      "collectedAt": "2026-12-26T00:59:04.558Z",
       "asOf": null,
       "quote": {
         "price": 35,
@@ -41797,13 +41797,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HASH11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.403Z",
+        "requestedAt": "2026-12-26T00:59:04.622Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/HASH11.json"
+        "path": "data/raw/2026-12-25/etf/HASH11.json"
       }
     },
     {
@@ -41811,7 +41811,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:20.742Z",
+      "collectedAt": "2026-12-26T00:59:11.170Z",
       "asOf": null,
       "quote": {
         "price": 44.69,
@@ -42319,13 +42319,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HODL11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.793Z",
+        "requestedAt": "2026-12-26T00:59:11.236Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/HODL11.json"
+        "path": "data/raw/2026-12-25/etf/HODL11.json"
       }
     },
     {
@@ -42333,7 +42333,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.799Z",
+      "collectedAt": "2026-12-26T00:59:12.298Z",
       "asOf": null,
       "quote": {
         "price": 89.99,
@@ -42841,13 +42841,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HTEK11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:21.858Z",
+        "requestedAt": "2026-12-26T00:59:12.361Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/HTEK11.json"
+        "path": "data/raw/2026-12-25/etf/HTEK11.json"
       }
     },
     {
@@ -42855,7 +42855,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:22.154Z",
+      "collectedAt": "2026-12-26T00:59:12.656Z",
       "asOf": null,
       "quote": {
         "price": 133.59,
@@ -43363,13 +43363,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IB5M11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.212Z",
+        "requestedAt": "2026-12-26T00:59:12.798Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/IB5M11.json"
+        "path": "data/raw/2026-12-25/etf/IB5M11.json"
       }
     },
     {
@@ -43377,7 +43377,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.968Z",
+      "collectedAt": "2026-12-26T00:59:12.573Z",
       "asOf": null,
       "quote": {
         "price": 137.7,
@@ -43885,13 +43885,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IBOB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.030Z",
+        "requestedAt": "2026-12-26T00:59:12.677Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/IBOB11.json"
+        "path": "data/raw/2026-12-25/etf/IBOB11.json"
       }
     },
     {
@@ -43899,7 +43899,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:20.582Z",
+      "collectedAt": "2026-12-26T00:59:11.075Z",
       "asOf": null,
       "quote": {
         "price": 123.44,
@@ -44407,13 +44407,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IMAB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.634Z",
+        "requestedAt": "2026-12-26T00:59:11.137Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/IMAB11.json"
+        "path": "data/raw/2026-12-25/etf/IMAB11.json"
       }
     },
     {
@@ -44421,7 +44421,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.084Z",
+      "collectedAt": "2026-12-26T00:59:11.535Z",
       "asOf": null,
       "quote": {
         "price": 109.36,
@@ -44929,13 +44929,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IRFM11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:21.143Z",
+        "requestedAt": "2026-12-26T00:59:11.610Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/IRFM11.json"
+        "path": "data/raw/2026-12-25/etf/IRFM11.json"
       }
     },
     {
@@ -44943,7 +44943,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.599Z",
+      "collectedAt": "2026-12-26T00:59:06.920Z",
       "asOf": null,
       "quote": {
         "price": 470.5,
@@ -45451,13 +45451,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/IVVB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:16.653Z",
+        "requestedAt": "2026-12-26T00:59:06.981Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/IVVB11.json"
+        "path": "data/raw/2026-12-25/etf/IVVB11.json"
       }
     },
     {
@@ -45465,7 +45465,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.771Z",
+      "collectedAt": "2026-12-26T00:59:03.486Z",
       "asOf": null,
       "quote": {
         "price": 131.05,
@@ -45973,13 +45973,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/LFTB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:13.822Z",
+        "requestedAt": "2026-12-26T00:59:03.540Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/LFTB11.json"
+        "path": "data/raw/2026-12-25/etf/LFTB11.json"
       }
     },
     {
@@ -45987,7 +45987,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.049Z",
+      "collectedAt": "2026-12-26T00:59:05.297Z",
       "asOf": null,
       "quote": {
         "price": 165.15,
@@ -46495,13 +46495,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/LFTS11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.102Z",
+        "requestedAt": "2026-12-26T00:59:05.363Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/LFTS11.json"
+        "path": "data/raw/2026-12-25/etf/LFTS11.json"
       }
     },
     {
@@ -46509,7 +46509,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.980Z",
+      "collectedAt": "2026-12-26T00:59:03.843Z",
       "asOf": null,
       "quote": {
         "price": 21.94,
@@ -47017,13 +47017,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/NASD11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.039Z",
+        "requestedAt": "2026-12-26T00:59:03.900Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/NASD11.json"
+        "path": "data/raw/2026-12-25/etf/NASD11.json"
       }
     },
     {
@@ -47031,7 +47031,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:20.381Z",
+      "collectedAt": "2026-12-26T00:59:10.809Z",
       "asOf": null,
       "quote": {
         "price": 71.19,
@@ -47539,13 +47539,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/NTNS11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.445Z",
+        "requestedAt": "2026-12-26T00:59:10.870Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/NTNS11.json"
+        "path": "data/raw/2026-12-25/etf/NTNS11.json"
       }
     },
     {
@@ -47553,7 +47553,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:17.648Z",
+      "collectedAt": "2026-12-26T00:59:08.025Z",
       "asOf": null,
       "quote": {
         "price": 11.6,
@@ -48061,13 +48061,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PACB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:17.717Z",
+        "requestedAt": "2026-12-26T00:59:08.109Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/PACB11.json"
+        "path": "data/raw/2026-12-25/etf/PACB11.json"
       }
     },
     {
@@ -48075,7 +48075,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:14.826Z",
+      "collectedAt": "2026-12-26T00:59:05.088Z",
       "asOf": null,
       "quote": {
         "price": 16.22,
@@ -48583,13 +48583,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/QBTC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:14.893Z",
+        "requestedAt": "2026-12-26T00:59:05.159Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/QBTC11.json"
+        "path": "data/raw/2026-12-25/etf/QBTC11.json"
       }
     },
     {
@@ -48597,7 +48597,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:18.371Z",
+      "collectedAt": "2026-12-26T00:59:08.426Z",
       "asOf": null,
       "quote": {
         "price": 6.08,
@@ -49105,13 +49105,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/QETH11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:18.457Z",
+        "requestedAt": "2026-12-26T00:59:08.490Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/QETH11.json"
+        "path": "data/raw/2026-12-25/etf/QETH11.json"
       }
     },
     {
@@ -49119,7 +49119,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.620Z",
+      "collectedAt": "2026-12-26T00:59:12.218Z",
       "asOf": null,
       "quote": {
         "price": 96.59,
@@ -49627,13 +49627,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/QQQI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:21.670Z",
+        "requestedAt": "2026-12-26T00:59:12.272Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/QQQI11.json"
+        "path": "data/raw/2026-12-25/etf/QQQI11.json"
       }
     },
     {
@@ -49641,7 +49641,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.755Z",
+      "collectedAt": "2026-12-26T00:59:06.030Z",
       "asOf": null,
       "quote": {
         "price": 4.1,
@@ -50149,13 +50149,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/QSOL11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.809Z",
+        "requestedAt": "2026-12-26T00:59:06.090Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/QSOL11.json"
+        "path": "data/raw/2026-12-25/etf/QSOL11.json"
       }
     },
     {
@@ -50163,7 +50163,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:20.926Z",
+      "collectedAt": "2026-12-26T00:59:11.454Z",
       "asOf": null,
       "quote": {
         "price": 82.37,
@@ -50663,13 +50663,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/REVE11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:20.978Z",
+        "requestedAt": "2026-12-26T00:59:11.516Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/REVE11.json"
+        "path": "data/raw/2026-12-25/etf/REVE11.json"
       }
     },
     {
@@ -50677,7 +50677,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:13.267Z",
+      "collectedAt": "2026-12-26T00:59:02.776Z",
       "asOf": null,
       "quote": {
         "price": 98.77,
@@ -51185,13 +51185,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SMAL11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:13.331Z",
+        "requestedAt": "2026-12-26T00:59:02.830Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SMAL11.json"
+        "path": "data/raw/2026-12-25/etf/SMAL11.json"
       }
     },
     {
@@ -51199,7 +51199,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:18.753Z",
+      "collectedAt": "2026-12-26T00:59:08.791Z",
       "asOf": null,
       "quote": {
         "price": 9.34,
@@ -51707,13 +51707,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SOLH11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:18.810Z",
+        "requestedAt": "2026-12-26T00:59:08.854Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SOLH11.json"
+        "path": "data/raw/2026-12-25/etf/SOLH11.json"
       }
     },
     {
@@ -51721,7 +51721,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:22.504Z",
+      "collectedAt": "2026-12-26T00:59:13.094Z",
       "asOf": null,
       "quote": {
         "price": 18.41,
@@ -52229,13 +52229,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SPXB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.564Z",
+        "requestedAt": "2026-12-26T00:59:13.161Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SPXB11.json"
+        "path": "data/raw/2026-12-25/etf/SPXB11.json"
       }
     },
     {
@@ -52243,7 +52243,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.462Z",
+      "collectedAt": "2026-12-26T00:59:06.763Z",
       "asOf": null,
       "quote": {
         "price": 57.4,
@@ -52751,13 +52751,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SPXI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:16.525Z",
+        "requestedAt": "2026-12-26T00:59:06.820Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SPXI11.json"
+        "path": "data/raw/2026-12-25/etf/SPXI11.json"
       }
     },
     {
@@ -52765,7 +52765,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:16.255Z",
+      "collectedAt": "2026-12-26T00:59:06.557Z",
       "asOf": null,
       "quote": {
         "price": 74.24,
@@ -53273,13 +53273,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SPXR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:16.302Z",
+        "requestedAt": "2026-12-26T00:59:06.622Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SPXR11.json"
+        "path": "data/raw/2026-12-25/etf/SPXR11.json"
       }
     },
     {
@@ -53287,7 +53287,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:19.462Z",
+      "collectedAt": "2026-12-26T00:59:09.886Z",
       "asOf": null,
       "quote": {
         "price": 112.57,
@@ -53795,13 +53795,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/SPYI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:19.512Z",
+        "requestedAt": "2026-12-26T00:59:09.937Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/SPYI11.json"
+        "path": "data/raw/2026-12-25/etf/SPYI11.json"
       }
     },
     {
@@ -53809,7 +53809,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.903Z",
+      "collectedAt": "2026-12-26T00:59:06.188Z",
       "asOf": null,
       "quote": {
         "price": 131.2,
@@ -54317,13 +54317,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/TECK11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.960Z",
+        "requestedAt": "2026-12-26T00:59:06.253Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/TECK11.json"
+        "path": "data/raw/2026-12-25/etf/TECK11.json"
       }
     },
     {
@@ -54331,7 +54331,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.275Z",
+      "collectedAt": "2026-12-26T00:59:11.841Z",
       "asOf": null,
       "quote": {
         "price": 107.46,
@@ -54839,13 +54839,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/USDB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:21.325Z",
+        "requestedAt": "2026-12-26T00:59:11.901Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/USDB11.json"
+        "path": "data/raw/2026-12-25/etf/USDB11.json"
       }
     },
     {
@@ -54853,7 +54853,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:21.446Z",
+      "collectedAt": "2026-12-26T00:59:11.913Z",
       "asOf": null,
       "quote": {
         "price": 21.81,
@@ -55361,13 +55361,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/USTK11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:21.499Z",
+        "requestedAt": "2026-12-26T00:59:12.004Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/USTK11.json"
+        "path": "data/raw/2026-12-25/etf/USTK11.json"
       }
     },
     {
@@ -55375,7 +55375,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:19.274Z",
+      "collectedAt": "2026-12-26T00:59:09.516Z",
       "asOf": null,
       "quote": {
         "price": 28.97,
@@ -55883,13 +55883,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/UTEC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:19.332Z",
+        "requestedAt": "2026-12-26T00:59:09.590Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/UTEC11.json"
+        "path": "data/raw/2026-12-25/etf/UTEC11.json"
       }
     },
     {
@@ -55897,7 +55897,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:19.627Z",
+      "collectedAt": "2026-12-26T00:59:10.044Z",
       "asOf": null,
       "quote": {
         "price": 153.91,
@@ -56405,13 +56405,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/WRLD11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:19.682Z",
+        "requestedAt": "2026-12-26T00:59:10.120Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/WRLD11.json"
+        "path": "data/raw/2026-12-25/etf/WRLD11.json"
       }
     },
     {
@@ -56419,7 +56419,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:22.326Z",
+      "collectedAt": "2026-12-26T00:59:12.981Z",
       "asOf": null,
       "quote": {
         "price": 12.81,
@@ -56927,13 +56927,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/XFIX11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:22.386Z",
+        "requestedAt": "2026-12-26T00:59:13.059Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/XFIX11.json"
+        "path": "data/raw/2026-12-25/etf/XFIX11.json"
       }
     },
     {
@@ -56941,7 +56941,7 @@
       "category": "etf",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:15.543Z",
+      "collectedAt": "2026-12-26T00:59:05.835Z",
       "asOf": null,
       "quote": {
         "price": 6.97,
@@ -57449,13 +57449,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/XINA11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:15.604Z",
+        "requestedAt": "2026-12-26T00:59:05.896Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/etf/XINA11.json"
+        "path": "data/raw/2026-12-25/etf/XINA11.json"
       }
     },
     {
@@ -57463,7 +57463,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:54.751Z",
+      "collectedAt": "2026-12-26T00:58:42.068Z",
       "asOf": null,
       "quote": {
         "price": 71.66,
@@ -57971,13 +57971,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:56.521Z",
+        "requestedAt": "2026-12-26T00:58:42.459Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/ABCP11.json"
+        "path": "data/raw/2026-12-25/fii/ABCP11.json"
       }
     },
     {
@@ -57985,7 +57985,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:54.793Z",
+      "collectedAt": "2026-12-26T00:58:42.140Z",
       "asOf": null,
       "quote": {
         "price": 73.5,
@@ -58493,13 +58493,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:55.110Z",
+        "requestedAt": "2026-12-26T00:58:42.260Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/AIEC11.json"
+        "path": "data/raw/2026-12-25/fii/AIEC11.json"
       }
     },
     {
@@ -58507,7 +58507,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:55.421Z",
+      "collectedAt": "2026-12-26T00:58:42.607Z",
       "asOf": null,
       "quote": {
         "price": 9.85,
@@ -59015,13 +59015,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:55.482Z",
+        "requestedAt": "2026-12-26T00:58:42.887Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/ALZR11.json"
+        "path": "data/raw/2026-12-25/fii/ALZR11.json"
       }
     },
     {
@@ -59029,7 +59029,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:55.782Z",
+      "collectedAt": "2026-12-26T00:58:42.779Z",
       "asOf": null,
       "quote": {
         "price": 105.77,
@@ -59537,13 +59537,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:55.989Z",
+        "requestedAt": "2026-12-26T00:58:42.842Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/BRCO11.json"
+        "path": "data/raw/2026-12-25/fii/BRCO11.json"
       }
     },
     {
@@ -59551,7 +59551,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:56.291Z",
+      "collectedAt": "2026-12-26T00:58:43.139Z",
       "asOf": null,
       "quote": {
         "price": 39.99,
@@ -60059,13 +60059,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRCR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:56.356Z",
+        "requestedAt": "2026-12-26T00:58:43.392Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/BRCR11.json"
+        "path": "data/raw/2026-12-25/fii/BRCR11.json"
       }
     },
     {
@@ -60073,7 +60073,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:56.653Z",
+      "collectedAt": "2026-12-26T00:58:43.215Z",
       "asOf": null,
       "quote": {
         "price": 7.89,
@@ -60581,13 +60581,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BTHF11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:56.872Z",
+        "requestedAt": "2026-12-26T00:58:43.278Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/BTHF11.json"
+        "path": "data/raw/2026-12-25/fii/BTHF11.json"
       }
     },
     {
@@ -60595,7 +60595,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:56.827Z",
+      "collectedAt": "2026-12-26T00:58:43.601Z",
       "asOf": null,
       "quote": {
         "price": 98,
@@ -61103,13 +61103,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BTLG11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:56.917Z",
+        "requestedAt": "2026-12-26T00:58:43.826Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/BTLG11.json"
+        "path": "data/raw/2026-12-25/fii/BTLG11.json"
       }
     },
     {
@@ -61117,7 +61117,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:57.172Z",
+      "collectedAt": "2026-12-26T00:58:43.698Z",
       "asOf": null,
       "quote": {
         "price": 6.76,
@@ -61625,13 +61625,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/CPTS11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:57.235Z",
+        "requestedAt": "2026-12-26T00:58:43.771Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/CPTS11.json"
+        "path": "data/raw/2026-12-25/fii/CPTS11.json"
       }
     },
     {
@@ -61639,7 +61639,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:57.217Z",
+      "collectedAt": "2026-12-26T00:58:44.071Z",
       "asOf": null,
       "quote": {
         "price": 13.08,
@@ -62147,13 +62147,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:57.425Z",
+        "requestedAt": "2026-12-26T00:58:44.130Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/DEVA11.json"
+        "path": "data/raw/2026-12-25/fii/DEVA11.json"
       }
     },
     {
@@ -62161,7 +62161,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:57.533Z",
+      "collectedAt": "2026-12-26T00:58:44.127Z",
       "asOf": null,
       "quote": {
         "price": 420,
@@ -62669,13 +62669,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:57.597Z",
+        "requestedAt": "2026-12-26T00:58:44.195Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/FIIB11.json"
+        "path": "data/raw/2026-12-25/fii/FIIB11.json"
       }
     },
     {
@@ -62683,7 +62683,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:57.728Z",
+      "collectedAt": "2026-12-26T00:58:44.494Z",
       "asOf": null,
       "quote": {
         "price": 20.09,
@@ -63191,13 +63191,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/FLRP11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:57.795Z",
+        "requestedAt": "2026-12-26T00:58:44.567Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/FLRP11.json"
+        "path": "data/raw/2026-12-25/fii/FLRP11.json"
       }
     },
     {
@@ -63205,7 +63205,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:57.895Z",
+      "collectedAt": "2026-12-26T00:58:44.548Z",
       "asOf": null,
       "quote": {
         "price": 8,
@@ -63713,13 +63713,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:57.972Z",
+        "requestedAt": "2026-12-26T00:58:44.595Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/GARE11.json"
+        "path": "data/raw/2026-12-25/fii/GARE11.json"
       }
     },
     {
@@ -63727,7 +63727,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.093Z",
+      "collectedAt": "2026-12-26T00:58:44.871Z",
       "asOf": null,
       "quote": {
         "price": 8.3,
@@ -64235,13 +64235,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/GGRC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:58.143Z",
+        "requestedAt": "2026-12-26T00:58:44.936Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/GGRC11.json"
+        "path": "data/raw/2026-12-25/fii/GGRC11.json"
       }
     },
     {
@@ -64249,7 +64249,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.271Z",
+      "collectedAt": "2026-12-26T00:58:44.891Z",
       "asOf": null,
       "quote": {
         "price": 9.3,
@@ -64757,13 +64757,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:58.324Z",
+        "requestedAt": "2026-12-26T00:58:44.955Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HCTR11.json"
+        "path": "data/raw/2026-12-25/fii/HCTR11.json"
       }
     },
     {
@@ -64771,7 +64771,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.438Z",
+      "collectedAt": "2026-12-26T00:58:45.229Z",
       "asOf": null,
       "quote": {
         "price": 17.87,
@@ -65279,13 +65279,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HGBS11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:58.615Z",
+        "requestedAt": "2026-12-26T00:58:45.439Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HGBS11.json"
+        "path": "data/raw/2026-12-25/fii/HGBS11.json"
       }
     },
     {
@@ -65293,7 +65293,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.620Z",
+      "collectedAt": "2026-12-26T00:58:45.256Z",
       "asOf": null,
       "quote": {
         "price": 148.72,
@@ -65801,13 +65801,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HGLG11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:58.683Z",
+        "requestedAt": "2026-12-26T00:58:45.325Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HGLG11.json"
+        "path": "data/raw/2026-12-25/fii/HGLG11.json"
       }
     },
     {
@@ -65815,7 +65815,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.912Z",
+      "collectedAt": "2026-12-26T00:58:45.625Z",
       "asOf": null,
       "quote": {
         "price": 110.89,
@@ -66323,13 +66323,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/HGRE11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:58.968Z",
+        "requestedAt": "2026-12-26T00:58:45.684Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HGRE11.json"
+        "path": "data/raw/2026-12-25/fii/HGRE11.json"
       }
     },
     {
@@ -66337,7 +66337,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:58.986Z",
+      "collectedAt": "2026-12-26T00:58:45.746Z",
       "asOf": null,
       "quote": {
         "price": 118.19,
@@ -66845,13 +66845,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:59.217Z",
+        "requestedAt": "2026-12-26T00:58:45.817Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HGRU11.json"
+        "path": "data/raw/2026-12-25/fii/HGRU11.json"
       }
     },
     {
@@ -66859,7 +66859,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:59.268Z",
+      "collectedAt": "2026-12-26T00:58:45.990Z",
       "asOf": null,
       "quote": {
         "price": 79.99,
@@ -67367,13 +67367,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:59.475Z",
+        "requestedAt": "2026-12-26T00:58:46.069Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HSLG11.json"
+        "path": "data/raw/2026-12-25/fii/HSLG11.json"
       }
     },
     {
@@ -67381,7 +67381,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:59.520Z",
+      "collectedAt": "2026-12-26T00:58:46.114Z",
       "asOf": null,
       "quote": {
         "price": 82.45,
@@ -67889,13 +67889,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:59.711Z",
+        "requestedAt": "2026-12-26T00:58:46.173Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/HSML11.json"
+        "path": "data/raw/2026-12-25/fii/HSML11.json"
       }
     },
     {
@@ -67903,7 +67903,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:08:59.772Z",
+      "collectedAt": "2026-12-26T00:58:46.362Z",
       "asOf": null,
       "quote": {
         "price": 59.27,
@@ -68411,13 +68411,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/JSRE11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:08:59.826Z",
+        "requestedAt": "2026-12-26T00:58:46.487Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/JSRE11.json"
+        "path": "data/raw/2026-12-25/fii/JSRE11.json"
       }
     },
     {
@@ -68425,7 +68425,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.005Z",
+      "collectedAt": "2026-12-26T00:58:46.470Z",
       "asOf": null,
       "quote": {
         "price": 104.1,
@@ -68933,13 +68933,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/KNCR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.058Z",
+        "requestedAt": "2026-12-26T00:58:46.531Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/KNCR11.json"
+        "path": "data/raw/2026-12-25/fii/KNCR11.json"
       }
     },
     {
@@ -68947,7 +68947,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.124Z",
+      "collectedAt": "2026-12-26T00:58:46.785Z",
       "asOf": null,
       "quote": {
         "price": 157.96,
@@ -69455,13 +69455,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/KNRI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.193Z",
+        "requestedAt": "2026-12-26T00:58:46.853Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/KNRI11.json"
+        "path": "data/raw/2026-12-25/fii/KNRI11.json"
       }
     },
     {
@@ -69469,7 +69469,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.370Z",
+      "collectedAt": "2026-12-26T00:58:46.847Z",
       "asOf": null,
       "quote": {
         "price": 8.43,
@@ -69977,13 +69977,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/KNSC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.421Z",
+        "requestedAt": "2026-12-26T00:58:46.913Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/KNSC11.json"
+        "path": "data/raw/2026-12-25/fii/KNSC11.json"
       }
     },
     {
@@ -69991,7 +69991,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.486Z",
+      "collectedAt": "2026-12-26T00:58:47.153Z",
       "asOf": null,
       "quote": {
         "price": 102.5,
@@ -70443,13 +70443,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/LVBI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.540Z",
+        "requestedAt": "2026-12-26T00:58:47.212Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/LVBI11.json"
+        "path": "data/raw/2026-12-25/fii/LVBI11.json"
       }
     },
     {
@@ -70457,7 +70457,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.717Z",
+      "collectedAt": "2026-12-26T00:58:47.232Z",
       "asOf": null,
       "quote": {
         "price": 8.8,
@@ -70965,13 +70965,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MXRF11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.773Z",
+        "requestedAt": "2026-12-26T00:58:47.287Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/MXRF11.json"
+        "path": "data/raw/2026-12-25/fii/MXRF11.json"
       }
     },
     {
@@ -70979,7 +70979,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:00.834Z",
+      "collectedAt": "2026-12-26T00:58:47.517Z",
       "asOf": null,
       "quote": {
         "price": 98.6,
@@ -71487,13 +71487,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PMLL11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:00.890Z",
+        "requestedAt": "2026-12-26T00:58:47.601Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/PMLL11.json"
+        "path": "data/raw/2026-12-25/fii/PMLL11.json"
       }
     },
     {
@@ -71501,7 +71501,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:01.069Z",
+      "collectedAt": "2026-12-26T00:58:47.585Z",
       "asOf": null,
       "quote": {
         "price": 63.53,
@@ -72009,13 +72009,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PVBI11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:01.117Z",
+        "requestedAt": "2026-12-26T00:58:47.651Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/PVBI11.json"
+        "path": "data/raw/2026-12-25/fii/PVBI11.json"
       }
     },
     {
@@ -72023,7 +72023,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:01.187Z",
+      "collectedAt": "2026-12-26T00:58:47.925Z",
       "asOf": null,
       "quote": {
         "price": 65.6,
@@ -72531,13 +72531,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RBRL11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:01.238Z",
+        "requestedAt": "2026-12-26T00:58:47.977Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RBRL11.json"
+        "path": "data/raw/2026-12-25/fii/RBRL11.json"
       }
     },
     {
@@ -72545,7 +72545,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:01.540Z",
+      "collectedAt": "2026-12-26T00:58:48.293Z",
       "asOf": null,
       "quote": {
         "price": 7.77,
@@ -73053,13 +73053,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RBVA11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:01.739Z",
+        "requestedAt": "2026-12-26T00:58:48.395Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RBVA11.json"
+        "path": "data/raw/2026-12-25/fii/RBVA11.json"
       }
     },
     {
@@ -73067,7 +73067,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:01.860Z",
+      "collectedAt": "2026-12-26T00:58:48.415Z",
       "asOf": null,
       "quote": {
         "price": 132.9,
@@ -73575,13 +73575,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RCRB11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:01.928Z",
+        "requestedAt": "2026-12-26T00:58:48.469Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RCRB11.json"
+        "path": "data/raw/2026-12-25/fii/RCRB11.json"
       }
     },
     {
@@ -73589,7 +73589,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.034Z",
+      "collectedAt": "2026-12-26T00:58:48.692Z",
       "asOf": null,
       "quote": {
         "price": 54.37,
@@ -74097,13 +74097,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RECR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.085Z",
+        "requestedAt": "2026-12-26T00:58:48.749Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RECR11.json"
+        "path": "data/raw/2026-12-25/fii/RECR11.json"
       }
     },
     {
@@ -74111,7 +74111,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.231Z",
+      "collectedAt": "2026-12-26T00:58:48.765Z",
       "asOf": null,
       "quote": {
         "price": 31,
@@ -74619,13 +74619,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RECT11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.286Z",
+        "requestedAt": "2026-12-26T00:58:48.811Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RECT11.json"
+        "path": "data/raw/2026-12-25/fii/RECT11.json"
       }
     },
     {
@@ -74633,7 +74633,7 @@
       "category": "fii",
       "subcategory": "Híbridos/Outros",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.381Z",
+      "collectedAt": "2026-12-26T00:58:49.073Z",
       "asOf": null,
       "quote": {
         "price": 67.67,
@@ -75141,13 +75141,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/RZTR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.434Z",
+        "requestedAt": "2026-12-26T00:58:49.127Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/RZTR11.json"
+        "path": "data/raw/2026-12-25/fii/RZTR11.json"
       }
     },
     {
@@ -75155,7 +75155,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.580Z",
+      "collectedAt": "2026-12-26T00:58:49.110Z",
       "asOf": null,
       "quote": {
         "price": 0.88,
@@ -75663,13 +75663,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.639Z",
+        "requestedAt": "2026-12-26T00:58:49.174Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/TORD11.json"
+        "path": "data/raw/2026-12-25/fii/TORD11.json"
       }
     },
     {
@@ -75677,7 +75677,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.730Z",
+      "collectedAt": "2026-12-26T00:58:49.424Z",
       "asOf": null,
       "quote": {
         "price": 14.62,
@@ -76185,13 +76185,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/BRAPI.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.784Z",
+        "requestedAt": "2026-12-26T00:58:49.489Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/URPR11.json"
+        "path": "data/raw/2026-12-25/fii/URPR11.json"
       }
     },
     {
@@ -76199,7 +76199,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:02.935Z",
+      "collectedAt": "2026-12-26T00:58:49.473Z",
       "asOf": null,
       "quote": {
         "price": 3.95,
@@ -76707,13 +76707,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VGHF11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:02.981Z",
+        "requestedAt": "2026-12-26T00:58:49.569Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/VGHF11.json"
+        "path": "data/raw/2026-12-25/fii/VGHF11.json"
       }
     },
     {
@@ -76721,7 +76721,7 @@
       "category": "fii",
       "subcategory": "Papel/CRI",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.089Z",
+      "collectedAt": "2026-12-26T00:58:49.807Z",
       "asOf": null,
       "quote": {
         "price": 7.99,
@@ -77229,13 +77229,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VGIR11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:03.176Z",
+        "requestedAt": "2026-12-26T00:58:49.860Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/VGIR11.json"
+        "path": "data/raw/2026-12-25/fii/VGIR11.json"
       }
     },
     {
@@ -77243,7 +77243,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.282Z",
+      "collectedAt": "2026-12-26T00:58:49.868Z",
       "asOf": null,
       "quote": {
         "price": 91.98,
@@ -77751,13 +77751,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VILG11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:03.336Z",
+        "requestedAt": "2026-12-26T00:58:49.918Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/VILG11.json"
+        "path": "data/raw/2026-12-25/fii/VILG11.json"
       }
     },
     {
@@ -77765,7 +77765,7 @@
       "category": "fii",
       "subcategory": "Lajes",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.479Z",
+      "collectedAt": "2026-12-26T00:58:50.153Z",
       "asOf": null,
       "quote": {
         "price": 3.94,
@@ -78273,13 +78273,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VINO11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:03.544Z",
+        "requestedAt": "2026-12-26T00:58:50.206Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/VINO11.json"
+        "path": "data/raw/2026-12-25/fii/VINO11.json"
       }
     },
     {
@@ -78287,7 +78287,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.641Z",
+      "collectedAt": "2026-12-26T00:58:50.214Z",
       "asOf": null,
       "quote": {
         "price": 104.59,
@@ -78795,13 +78795,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VISC11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:03.698Z",
+        "requestedAt": "2026-12-26T00:58:50.281Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/VISC11.json"
+        "path": "data/raw/2026-12-25/fii/VISC11.json"
       }
     },
     {
@@ -78809,7 +78809,7 @@
       "category": "fii",
       "subcategory": "Logística",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.838Z",
+      "collectedAt": "2026-12-26T00:58:50.533Z",
       "asOf": null,
       "quote": {
         "price": 86.15,
@@ -79317,13 +79317,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/XPLG11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:03.894Z",
+        "requestedAt": "2026-12-26T00:58:50.587Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/XPLG11.json"
+        "path": "data/raw/2026-12-25/fii/XPLG11.json"
       }
     },
     {
@@ -79331,7 +79331,7 @@
       "category": "fii",
       "subcategory": "Shoppings",
       "source": "brapi",
-      "collectedAt": "2026-12-25T01:09:03.992Z",
+      "collectedAt": "2026-12-26T00:58:50.575Z",
       "asOf": null,
       "quote": {
         "price": 91.03,
@@ -79839,13 +79839,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/XPML11.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-25T01:09:04.059Z",
+        "requestedAt": "2026-12-26T00:58:50.619Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-24/fii/XPML11.json"
+        "path": "data/raw/2026-12-25/fii/XPML11.json"
       }
     }
   ]
