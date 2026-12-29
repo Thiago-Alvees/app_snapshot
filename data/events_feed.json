@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-26T00:59:21.772Z",
+  "generatedAt": "2026-12-29T03:38:17.791Z",
   "provider": "CVM IPE",
   "items": [
+    {
+      "id": "009512IPE231220260135665207-96:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Petrobras conclui aquisição do campo de Tartaruga Verde e do Módulo III do campo de Espadarte",
+      "referenceDate": "2026-12-23T00:00:00.000Z",
+      "deliveredAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604225&numSequencia=1128931&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE231220260135665207-96"
+    },
+    {
+      "id": "009512IPE231220260142188116-49:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Petrobras assina contrato para construção de FPSO destinado à revitalização de Albacora",
+      "referenceDate": "2026-12-23T00:00:00.000Z",
+      "deliveredAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604231&numSequencia=1128937&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE231220260142188116-49"
+    },
+    {
+      "id": "009512IPE231220260168664017-07:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Petrobras e EDF power solutions firmam parceria para implantação de usina eólica na Bahia com fornecimento de energia renovável à Transpetro",
+      "referenceDate": "2026-12-23T00:00:00.000Z",
+      "deliveredAt": "2026-12-23T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604434&numSequencia=1129140&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE231220260168664017-07"
+    },
+    {
+      "id": "009512IPE221220260155250424-17:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Comunicado ao Mercado",
+      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
+      "subject": "Eleição do Diretor Executivo de Transição Energética e Sustentabilidade",
+      "referenceDate": "2026-12-22T00:00:00.000Z",
+      "deliveredAt": "2026-12-22T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604025&numSequencia=1128731&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE221220260155250424-17"
+    },
+    {
+      "id": "009512IPE221220260135778521-43:PETR4",
+      "ticker": "PETR4",
+      "assetClass": "STOCK",
+      "cvmCode": 9512,
+      "companyName": "PETRÓLEO BRASILEIRO S.A. - PETROBRAS",
+      "category": "Fato Relevante",
+      "type": "",
+      "subject": "Petrobras aprova extensão temporária do período de apuração da Estratégia Comercial para Diesel e Gasolina",
+      "referenceDate": "2026-12-22T00:00:00.000Z",
+      "deliveredAt": "2026-12-22T00:00:00.000Z",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1604024&numSequencia=1128730&numVersao=1",
+      "version": "1",
+      "protocol": "009512IPE221220260135778521-43"
+    },
     {
       "id": "009512IPE181220260141651090-05:PETR4",
       "ticker": "PETR4",
@@ -1484,6 +1559,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 98
+    "itemsGenerated": 103
   }
 }

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "runDate": "2026-12-25",
+  "runDate": "2026-12-29",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-26T00:58:42.066Z",
-  "finishedAt": "2026-12-26T00:59:20.450Z",
-  "durationMs": 38384,
+  "startedAt": "2026-12-29T03:31:13.330Z",
+  "finishedAt": "2026-12-29T03:38:16.424Z",
+  "durationMs": 423094,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
-    "usedRequests": 192
+    "usedRequests": 220
   },
   "totals": {
     "processed": 171,
-    "succeeded": 160,
-    "failed": 11,
+    "succeeded": 68,
+    "failed": 103,
     "fallback": 0
   },
   "filters": {
@@ -24,7 +24,7 @@
     "marketSnapshotPath": "data/latest/market-snapshot.json",
     "benchmarksPath": "data/latest/benchmarks.json",
     "manifestPath": "data/latest/manifest.json",
-    "logsPath": "data/logs/2026-12-25/update-market-snapshot.log.jsonl"
+    "logsPath": "data/logs/2026-12-29/update-market-snapshot.log.jsonl"
   },
   "errors": [
     {
@@ -40,59 +40,617 @@
       "status": 404
     },
     {
+      "symbol": "EQTL3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SMFT3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "TOTS3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RDOR3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RENT3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SBSP3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "WEGE3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VBBR3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BPAC11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SUZB3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "EMBR3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SANB11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "CSMG3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BBSE3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SAPR11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VIVT3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
       "symbol": "PORT3",
       "category": "acao",
-      "message": "Error: BRAPI: symbol not found (PORT3)",
-      "status": 404
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ENGI11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "CPFE3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "TAEE11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ELET3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ELET6",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "JBSS3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "KLBN11",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "SMAL11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BOVA11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "GOLD11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "LFTB11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "NASD11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BOVX11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HASH11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ETHE11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "COIN11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "QBTC11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "LFTS11",
+      "category": "etf",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BOVV11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DEBB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "XINA11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "QSOL11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "TECK11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "BITH11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "SPXR11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "SPXI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IVVB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DVER11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "B5P211",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "AUPO11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DOLA11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "GOLD11T",
       "category": "etf",
-      "message": "Error: BRAPI: symbol not found (GOLD11T)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "PACB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "BITI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "QETH11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "SOLH11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ACWI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "UTEC11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "SPYI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "WRLD11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "USAL11",
       "category": "etf",
-      "message": "Error: BRAPI: symbol not found (USAL11)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DIVO11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ETHY11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "NTNS11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IMAB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "HODL11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "REVE11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IRFM11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "USDB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "USTK11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "QQQI11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "HTEK11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IBOB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IB5M11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "XFIX11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "SPXB11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DIVD11",
+      "category": "etf",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "AAPL34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "MSFT34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "AMZO34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "GOGL34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "TSLA34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "NVDC34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "META34",
       "category": "bdr",
-      "message": "Error: BRAPI: symbol not found (META34)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "NFLX34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "DISB34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "INTC34",
       "category": "bdr",
-      "message": "Error: BRAPI: symbol not found (INTC34)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ORCL34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "PYPL34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "MCDC34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "VISA34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "JNJB34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "PFGC34",
       "category": "bdr",
-      "message": "Error: BRAPI: symbol not found (PFGC34)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "BABA34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "KOCA34",
       "category": "bdr",
-      "message": "Error: BRAPI: symbol not found (KOCA34)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "N1KE34",
       "category": "bdr",
-      "message": "Error: BRAPI: symbol not found (N1KE34)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "WALM34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IFIX",
+      "category": "benchmark",
+      "kind": "index",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IBOV",
+      "category": "benchmark",
+      "kind": "index",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "IBBR",
       "category": "benchmark",
       "kind": "index",
-      "message": "Error: BRAPI: index not found (IBBR)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IDIV",
+      "category": "benchmark",
+      "kind": "index",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "CDI",
+      "category": "benchmark",
+      "kind": "primeRate",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "IPCA",
+      "category": "benchmark",
+      "kind": "inflation",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "USDBRL",
+      "category": "benchmark",
+      "kind": "currency",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     }
   ]
 }
