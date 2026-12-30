@@ -2,9 +2,9 @@
   "version": 1,
   "runDate": "2026-12-29",
   "timezone": "America/Fortaleza",
-  "startedAt": "2026-12-29T03:31:13.330Z",
-  "finishedAt": "2026-12-29T03:38:16.424Z",
-  "durationMs": 423094,
+  "startedAt": "2026-12-30T01:47:51.835Z",
+  "finishedAt": "2026-12-30T01:59:14.087Z",
+  "durationMs": 682252,
   "budget": {
     "plannedRequests": 171,
     "maxRequests": 220,
@@ -12,8 +12,8 @@
   },
   "totals": {
     "processed": 171,
-    "succeeded": 68,
-    "failed": 103,
+    "succeeded": 4,
+    "failed": 167,
     "fallback": 0
   },
   "filters": {
@@ -28,226 +28,610 @@
   },
   "errors": [
     {
+      "symbol": "AIEC11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ABCP11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ALZR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BRCO11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BRCR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BTHF11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BTLG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "CPTS11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "DEVA11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "FIIB11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "FLRP11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "GARE11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "GGRC11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HCTR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HGBS11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HGLG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HGRE11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HGRU11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HSLG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "HSML11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "JSRE11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "KNCR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "KNRI11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "KNSC11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "LVBI11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "MXRF11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "PMLL11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "PVBI11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RBRL11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
       "symbol": "RBRR11",
       "category": "fii",
-      "message": "Error: BRAPI: symbol not found (RBRR11)",
-      "status": 404
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RBVA11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RCRB11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RECR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RECT11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "RZTR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "TORD11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "URPR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VGHF11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VGIR11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VILG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VINO11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VISC11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "XPLG11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "XPML11",
+      "category": "fii",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "B3SA3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "CPLE3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ITSA4",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "VAMO3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "CSAN3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BBDC4",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ABEV3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "BBAS3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "ASAI3",
+      "category": "acao",
+      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
+      "status": 429
+    },
+    {
+      "symbol": "PRIO3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "BRAV3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "AXIA3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "LREN3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "CMIG4",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "RUMO3",
       "category": "acao",
-      "message": "Error: BRAPI: symbol not found (RUMO3)",
-      "status": 404
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "PETR3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "RADL3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "AXIA7",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "GGBR4",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ENEV3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "ALOS3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "MRFG3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "EQTL3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SMFT3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
-    },
-    {
-      "symbol": "TOTS3",
-      "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "RDOR3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "TOTS3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "RENT3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SBSP3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
-    },
-    {
-      "symbol": "WEGE3",
-      "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "VBBR3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "WEGE3",
+      "category": "acao",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "BPAC11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SUZB3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "EMBR3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SANB11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "CSMG3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "BBSE3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SAPR11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "VIVT3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "PORT3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "ENGI11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "CPFE3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "TAEE11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "ELET3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "ELET6",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "JBSS3",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "KLBN11",
       "category": "acao",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "SMAL11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "BOVA11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "GOLD11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "LFTB11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "NASD11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "BOVX11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "HASH11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "ETHE11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "COIN11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "QBTC11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "LFTS11",
       "category": "etf",
-      "message": "HttpError: HTTP 429 - {\"error\":true,\"message\":\"Limite mensal de 1.000 requisições atingido no plano Gratuito. A cota volta em 18/01/2027; até lá sua aplicação para de receber dados. O plano Startup (R$ 119,99/mês) libera 1",
-      "status": 429
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
     },
     {
       "symbol": "BOVV11",
@@ -448,13 +832,13 @@
       "status": null
     },
     {
-      "symbol": "HTEK11",
+      "symbol": "IBOB11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "IBOB11",
+      "symbol": "HTEK11",
       "category": "etf",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -496,13 +880,13 @@
       "status": null
     },
     {
-      "symbol": "AMZO34",
+      "symbol": "GOGL34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "GOGL34",
+      "symbol": "AMZO34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
@@ -568,25 +952,25 @@
       "status": null
     },
     {
-      "symbol": "JNJB34",
-      "category": "bdr",
-      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
-      "status": null
-    },
-    {
       "symbol": "PFGC34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
-      "symbol": "BABA34",
+      "symbol": "JNJB34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null
     },
     {
       "symbol": "KOCA34",
+      "category": "bdr",
+      "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
+      "status": null
+    },
+    {
+      "symbol": "BABA34",
       "category": "bdr",
       "message": "BudgetExceededError: request budget exceeded: used=220, amount=1, max=220",
       "status": null

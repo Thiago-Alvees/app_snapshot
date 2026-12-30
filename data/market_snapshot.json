@@ -1,156 +1,30 @@
 {
-  "generatedAt": "2026-12-29T03:31:13.331Z",
+  "generatedAt": "2026-12-30T01:47:51.836Z",
   "provider": "brapi",
   "items": [
     {
-      "ticker": "ABEV3",
-      "assetClass": "STOCK",
-      "price": 15.03,
-      "priceUpdatedAt": "2026-12-29T03:31:24.871Z"
-    },
-    {
-      "ticker": "ALOS3",
-      "assetClass": "STOCK",
-      "price": 27.29,
-      "priceUpdatedAt": "2026-12-29T03:31:27.331Z"
-    },
-    {
-      "ticker": "ASAI3",
-      "assetClass": "STOCK",
-      "price": 9.86,
-      "priceUpdatedAt": "2026-12-29T03:31:25.258Z"
-    },
-    {
-      "ticker": "AXIA3",
-      "assetClass": "STOCK",
-      "price": 49.12,
-      "priceUpdatedAt": "2026-12-29T03:31:25.867Z"
-    },
-    {
-      "ticker": "AXIA7",
-      "assetClass": "STOCK",
-      "price": 49.91,
-      "priceUpdatedAt": "2026-12-29T03:31:26.842Z"
-    },
-    {
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "price": 15.3,
-      "priceUpdatedAt": "2026-12-29T03:31:23.603Z"
-    },
-    {
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "price": 14.55,
-      "priceUpdatedAt": "2026-12-29T03:31:25.202Z"
-    },
-    {
-      "ticker": "BBDC4",
-      "assetClass": "STOCK",
-      "price": 14.34,
-      "priceUpdatedAt": "2026-12-29T03:31:24.321Z"
-    },
-    {
-      "ticker": "BRAV3",
-      "assetClass": "STOCK",
-      "price": 10.93,
-      "priceUpdatedAt": "2026-12-29T03:31:25.639Z"
-    },
-    {
-      "ticker": "CMIG4",
-      "assetClass": "STOCK",
-      "price": 10.8,
-      "priceUpdatedAt": "2026-12-29T03:31:26.196Z"
-    },
-    {
-      "ticker": "CPLE3",
-      "assetClass": "STOCK",
-      "price": 15.02,
-      "priceUpdatedAt": "2026-12-29T03:31:23.686Z"
-    },
-    {
-      "ticker": "CSAN3",
-      "assetClass": "STOCK",
-      "price": 3.12,
-      "priceUpdatedAt": "2026-12-29T03:31:24.241Z"
-    },
-    {
-      "ticker": "ENEV3",
-      "assetClass": "STOCK",
-      "price": 26.62,
-      "priceUpdatedAt": "2026-12-29T03:31:27.154Z"
-    },
-    {
-      "ticker": "GGBR4",
-      "assetClass": "STOCK",
-      "price": 24.93,
-      "priceUpdatedAt": "2026-12-29T03:31:27.008Z"
-    },
-    {
-      "ticker": "ITSA4",
-      "assetClass": "STOCK",
-      "price": 12.86,
-      "priceUpdatedAt": "2026-12-29T03:31:23.931Z"
-    },
-    {
       "ticker": "ITUB4",
       "assetClass": "STOCK",
-      "price": 39.34,
-      "priceUpdatedAt": "2026-12-29T03:31:24.560Z"
-    },
-    {
-      "ticker": "LREN3",
-      "assetClass": "STOCK",
-      "price": 8.45,
-      "priceUpdatedAt": "2026-12-29T03:31:25.957Z"
+      "price": 39.32,
+      "priceUpdatedAt": "2026-12-30T01:51:22.176Z"
     },
     {
       "ticker": "MGLU3",
       "assetClass": "STOCK",
-      "price": 10.07,
-      "priceUpdatedAt": "2026-12-29T03:31:24.949Z"
-    },
-    {
-      "ticker": "MRFG3",
-      "assetClass": "STOCK",
-      "price": 18.12,
-      "priceUpdatedAt": "2026-12-29T03:31:27.471Z"
-    },
-    {
-      "ticker": "PETR3",
-      "assetClass": "STOCK",
-      "price": 46.98,
-      "priceUpdatedAt": "2026-12-29T03:31:26.520Z"
+      "price": 8.08,
+      "priceUpdatedAt": "2026-12-30T01:51:23.038Z"
     },
     {
       "ticker": "PETR4",
       "assetClass": "STOCK",
-      "price": 41.63,
-      "priceUpdatedAt": "2026-12-29T03:31:23.373Z"
-    },
-    {
-      "ticker": "PRIO3",
-      "assetClass": "STOCK",
-      "price": 58.63,
-      "priceUpdatedAt": "2026-12-29T03:31:25.515Z"
-    },
-    {
-      "ticker": "RADL3",
-      "assetClass": "STOCK",
-      "price": 15.78,
-      "priceUpdatedAt": "2026-12-29T03:31:26.692Z"
+      "price": 42.11,
+      "priceUpdatedAt": "2026-12-30T01:50:57.074Z"
     },
     {
       "ticker": "VALE3",
       "assetClass": "STOCK",
-      "price": 55.22,
-      "priceUpdatedAt": "2026-12-29T03:31:24.636Z"
-    },
-    {
-      "ticker": "VAMO3",
-      "assetClass": "STOCK",
-      "price": 2.84,
-      "priceUpdatedAt": "2026-12-29T03:31:24.006Z"
+      "price": 54.84,
+      "priceUpdatedAt": "2026-12-30T01:51:22.539Z"
     }
   ]
 }

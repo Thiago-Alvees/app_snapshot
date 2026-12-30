@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:38:17.791Z",
+  "generatedAt": "2026-12-30T01:59:15.260Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1501,51 +1501,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1564330&numSequencia=1089036&numVersao=1",
       "version": "1",
       "protocol": "021610IPE020920260107772250-18"
-    },
-    {
-      "id": "001023IPE010920260144225664-21:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Comunicado ao Mercado",
-      "type": "Apresentações a analistas/agentes do mercado",
-      "subject": "Apresentação Instituciponal 2T26",
-      "referenceDate": "2026-09-01T00:00:00.000Z",
-      "deliveredAt": "2026-09-01T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563679&numSequencia=1088385&numVersao=1",
-      "version": "1",
-      "protocol": "001023IPE010920260144225664-21"
-    },
-    {
-      "id": "001023IPE010920260195414678-41:BBAS3",
-      "ticker": "BBAS3",
-      "assetClass": "STOCK",
-      "cvmCode": 1023,
-      "companyName": "BANCO DO BRASIL S.A.",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Atualização do valor JCP Complementar até a data base.",
-      "referenceDate": "2026-09-01T00:00:00.000Z",
-      "deliveredAt": "2026-09-01T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563648&numSequencia=1088354&numVersao=1",
-      "version": "1",
-      "protocol": "001023IPE010920260195414678-41"
-    },
-    {
-      "id": "021610IPE010920260173855826-82:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Decisões do CARF em processos relativos à tributação das variações cambiais do investimento no CME Group Inc. (2015 e 2016)",
-      "referenceDate": "2026-09-01T00:00:00.000Z",
-      "deliveredAt": "2026-09-01T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563713&numSequencia=1088419&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE010920260173855826-82"
     }
   ],
   "audit": {
@@ -1559,6 +1514,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 103
+    "itemsGenerated": 100
   }
 }
