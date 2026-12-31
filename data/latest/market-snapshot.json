@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T01:47:51.836Z",
+  "generatedAt": "2026-12-31T01:32:00.612Z",
   "timezone": "America/Fortaleza",
-  "runDate": "2026-12-29",
+  "runDate": "2026-12-30",
   "provider": "brapi",
   "items": [
     {
@@ -10,35 +10,27 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-30T01:51:22.176Z",
+      "collectedAt": "2026-12-31T01:35:30.417Z",
       "asOf": null,
       "quote": {
-        "price": 39.32,
-        "change": -0.02,
-        "changePercent": -0.05,
-        "open": 39.35,
-        "previousClose": 39.34,
-        "dayHigh": 39.54,
-        "dayLow": 39.08,
-        "volume": 17041400,
-        "marketCap": 461662143939,
+        "price": 39.47,
+        "change": 0.15,
+        "changePercent": 0.38,
+        "open": 39.59,
+        "previousClose": 39.32,
+        "dayHigh": 39.59,
+        "dayLow": 39.2,
+        "volume": 12735500,
+        "marketCap": 461891494790,
         "currency": "BRL"
       },
       "stats": {
-        "pe": 9.511139062915749,
+        "pe": 9.547422655475193,
         "eps": 4.3316375,
         "week52High": 50.85,
         "week52Low": 37.35
       },
       "history3m": [
-        {
-          "date": "2026-10-01",
-          "open": 44.35,
-          "high": 44.63,
-          "low": 43.41,
-          "close": 44.15,
-          "volume": 58873000
-        },
         {
           "date": "2026-10-02",
           "open": 45.25,
@@ -502,6 +494,14 @@
           "low": 39.08,
           "close": 39.32,
           "volume": 17041400
+        },
+        {
+          "date": "2026-12-30",
+          "open": 39.59,
+          "high": 39.59,
+          "low": 39.2,
+          "close": 39.47,
+          "volume": 12735500
         }
       ],
       "branding": {
@@ -510,13 +510,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-30T01:51:22.220Z",
+        "requestedAt": "2026-12-31T01:35:30.473Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-29/acao/ITUB4.json"
+        "path": "data/raw/2026-12-30/acao/ITUB4.json"
       }
     },
     {
@@ -524,18 +524,18 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-30T01:51:23.038Z",
+      "collectedAt": "2026-12-31T01:35:32.409Z",
       "asOf": null,
       "quote": {
-        "price": 8.08,
-        "change": -1.99,
-        "changePercent": -19.76,
-        "open": 9.42,
-        "previousClose": 10.07,
-        "dayHigh": 9.55,
-        "dayLow": 8.02,
-        "volume": 69307200,
-        "marketCap": 7811249102,
+        "price": 8.29,
+        "change": 0.21,
+        "changePercent": 2.6,
+        "open": 8.2,
+        "previousClose": 8.08,
+        "dayHigh": 8.62,
+        "dayLow": 8.11,
+        "volume": 46597200,
+        "marketCap": 6267616093,
         "currency": "BRL"
       },
       "stats": {
@@ -545,14 +545,6 @@
         "week52Low": 3.76
       },
       "history3m": [
-        {
-          "date": "2026-10-01",
-          "open": 7.4,
-          "high": 7.64,
-          "low": 7.25,
-          "close": 7.57,
-          "volume": 32439900
-        },
         {
           "date": "2026-10-02",
           "open": 7.77,
@@ -1016,6 +1008,14 @@
           "low": 8.02,
           "close": 8.08,
           "volume": 69307200
+        },
+        {
+          "date": "2026-12-30",
+          "open": 8.2,
+          "high": 8.62,
+          "low": 8.11,
+          "close": 8.29,
+          "volume": 46597200
         }
       ],
       "branding": {
@@ -1024,13 +1024,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-30T01:51:23.083Z",
+        "requestedAt": "2026-12-31T01:35:32.464Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-29/acao/MGLU3.json"
+        "path": "data/raw/2026-12-30/acao/MGLU3.json"
       }
     },
     {
@@ -1038,35 +1038,27 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-30T01:50:57.074Z",
+      "collectedAt": "2026-12-31T01:35:05.817Z",
       "asOf": null,
       "quote": {
-        "price": 42.11,
-        "change": 0.48,
-        "changePercent": 1.15,
-        "open": 41.77,
-        "previousClose": 41.63,
-        "dayHigh": 42.38,
-        "dayLow": 41.76,
-        "volume": 48425000,
-        "marketCap": 570743927379,
+        "price": 41.8,
+        "change": -0.31,
+        "changePercent": -0.74,
+        "open": 41.85,
+        "previousClose": 42.11,
+        "dayHigh": 41.98,
+        "dayLow": 41.55,
+        "volume": 23512700,
+        "marketCap": 577684238246,
         "currency": "BRL"
       },
       "stats": {
-        "pe": 3.8651111988177953,
+        "pe": 3.8366575186555174,
         "eps": 10.8948647,
         "week52High": 59.79,
         "week52Low": 29.53
       },
       "history3m": [
-        {
-          "date": "2026-10-01",
-          "open": 49.66,
-          "high": 50.03,
-          "low": 49.13,
-          "close": 49.77,
-          "volume": 34127800
-        },
         {
           "date": "2026-10-02",
           "open": 49.74,
@@ -1530,6 +1522,14 @@
           "low": 41.76,
           "close": 42.11,
           "volume": 48425000
+        },
+        {
+          "date": "2026-12-30",
+          "open": 41.85,
+          "high": 41.98,
+          "low": 41.55,
+          "close": 41.8,
+          "volume": 23512700
         }
       ],
       "branding": {
@@ -1538,13 +1538,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-30T01:50:57.117Z",
+        "requestedAt": "2026-12-31T01:35:05.865Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-29/acao/PETR4.json"
+        "path": "data/raw/2026-12-30/acao/PETR4.json"
       }
     },
     {
@@ -1552,35 +1552,27 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2026-12-30T01:51:22.539Z",
+      "collectedAt": "2026-12-31T01:35:30.765Z",
       "asOf": null,
       "quote": {
-        "price": 54.84,
-        "change": -0.38,
-        "changePercent": -0.69,
-        "open": 55.2,
-        "previousClose": 55.22,
-        "dayHigh": 55.26,
-        "dayLow": 54.71,
-        "volume": 9254300,
-        "marketCap": 220081189449,
+        "price": 54.06,
+        "change": -0.78,
+        "changePercent": -1.42,
+        "open": 54.89,
+        "previousClose": 54.84,
+        "dayHigh": 55.01,
+        "dayLow": 54.06,
+        "volume": 12649200,
+        "marketCap": 218566682292,
         "currency": "BRL"
       },
       "stats": {
-        "pe": 107.6138147566719,
+        "pe": 106.08320251177393,
         "eps": 0.5177087,
         "week52High": 91.62,
-        "week52Low": 54.19
+        "week52Low": 54.06
       },
       "history3m": [
-        {
-          "date": "2026-10-01",
-          "open": 69.57,
-          "high": 70.4,
-          "low": 68.67,
-          "close": 70.3,
-          "volume": 26580100
-        },
         {
           "date": "2026-10-02",
           "open": 71.21,
@@ -2044,6 +2036,14 @@
           "low": 54.71,
           "close": 54.84,
           "volume": 9254300
+        },
+        {
+          "date": "2026-12-30",
+          "open": 54.89,
+          "high": 55.01,
+          "low": 54.06,
+          "close": 54.06,
+          "volume": 12649200
         }
       ],
       "branding": {
@@ -2052,13 +2052,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VALE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2026-12-30T01:51:22.586Z",
+        "requestedAt": "2026-12-31T01:35:30.813Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-29/acao/VALE3.json"
+        "path": "data/raw/2026-12-30/acao/VALE3.json"
       }
     }
   ]

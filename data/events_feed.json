@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:59:15.260Z",
+  "generatedAt": "2026-12-31T01:43:22.484Z",
   "provider": "CVM IPE",
   "items": [
     {
@@ -1486,21 +1486,6 @@
       "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565745&numSequencia=1090451&numVersao=1",
       "version": "1",
       "protocol": "001023IPE080920260131837011-79"
-    },
-    {
-      "id": "021610IPE020920260107772250-18:B3SA3",
-      "ticker": "B3SA3",
-      "assetClass": "STOCK",
-      "cvmCode": 21610,
-      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
-      "category": "Comunicado ao Mercado",
-      "type": "Outros Comunicados Não Considerados Fatos Relevantes",
-      "subject": "Comunicado ao Mercado - Conclusão da Aquisição de Controle Acionário da CRDC",
-      "referenceDate": "2026-09-02T00:00:00.000Z",
-      "deliveredAt": "2026-09-02T00:00:00.000Z",
-      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1564330&numSequencia=1089036&numVersao=1",
-      "version": "1",
-      "protocol": "021610IPE020920260107772250-18"
     }
   ],
   "audit": {
@@ -1514,6 +1499,6 @@
       2025
     ],
     "tickersCovered": 5,
-    "itemsGenerated": 100
+    "itemsGenerated": 99
   }
 }
