@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T01:48:56.386Z",
+  "generatedAt": "2027-01-02T01:50:56.680Z",
   "timezone": "America/Fortaleza",
-  "runDate": "2026-12-31",
+  "runDate": "2027-01-01",
   "provider": "brapi",
   "items": [
     {
@@ -10,7 +10,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2027-01-01T01:52:23.219Z",
+      "collectedAt": "2027-01-02T01:54:23.002Z",
       "asOf": null,
       "quote": {
         "price": 39.47,
@@ -502,13 +502,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/ITUB4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2027-01-01T01:52:23.281Z",
+        "requestedAt": "2027-01-02T01:54:23.031Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-31/acao/ITUB4.json"
+        "path": "data/raw/2027-01-01/acao/ITUB4.json"
       }
     },
     {
@@ -516,7 +516,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2027-01-01T01:52:24.644Z",
+      "collectedAt": "2027-01-02T01:54:23.386Z",
       "asOf": null,
       "quote": {
         "price": 8.29,
@@ -1008,13 +1008,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/MGLU3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2027-01-01T01:52:24.689Z",
+        "requestedAt": "2027-01-02T01:54:23.417Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-31/acao/MGLU3.json"
+        "path": "data/raw/2027-01-01/acao/MGLU3.json"
       }
     },
     {
@@ -1022,7 +1022,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2027-01-01T01:51:58.379Z",
+      "collectedAt": "2027-01-02T01:53:58.312Z",
       "asOf": null,
       "quote": {
         "price": 41.8,
@@ -1514,13 +1514,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/PETR4.svg"
       },
       "providerMeta": {
-        "requestedAt": "2027-01-01T01:51:58.423Z",
+        "requestedAt": "2027-01-02T01:53:58.345Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-31/acao/PETR4.json"
+        "path": "data/raw/2027-01-01/acao/PETR4.json"
       }
     },
     {
@@ -1528,7 +1528,7 @@
       "category": "acao",
       "subcategory": null,
       "source": "brapi",
-      "collectedAt": "2027-01-01T01:52:23.563Z",
+      "collectedAt": "2027-01-02T01:54:23.078Z",
       "asOf": null,
       "quote": {
         "price": 54.06,
@@ -2020,13 +2020,13 @@
         "logoUrl": "https://icons.brapi.dev/icons/VALE3.svg"
       },
       "providerMeta": {
-        "requestedAt": "2027-01-01T01:52:23.608Z",
+        "requestedAt": "2027-01-02T01:54:23.108Z",
         "responseStatus": 200,
         "stale": false,
         "fallbackUsed": false
       },
       "rawRef": {
-        "path": "data/raw/2026-12-31/acao/VALE3.json"
+        "path": "data/raw/2027-01-01/acao/VALE3.json"
       }
     }
   ]
